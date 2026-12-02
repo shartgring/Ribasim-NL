@@ -26,7 +26,7 @@ Each link opens the part of the [model viewer](../viewer.qmd) with the model of 
 | Vallei en Veluwe | Gravity controlled | [Beschrijving](ValleienVeluwe.qmd) | [43](../viewer.qmd#authority=43) |
 | Vechtstromen | Gravity controlled | [Beschrijving](Vechtstromen.qmd) | [44](../viewer.qmd#authority=44) |
 | Amstel, Gooi en Vecht | [Level controlled](../workflow/level-controlled.qmd) | | [11](../viewer.qmd#authority=11) |
-| Delfland | Level controlled | | [15](../viewer.qmd#authority=15) |
+| Delfland | Level controlled | [Beschrijving](Delfland.qmd) | [15](../viewer.qmd#authority=15) |
 | Hollands Noorderkwartier | Level controlled | [Beschrijving](HollandsNoorderkwartier.qmd) | [12](../viewer.qmd#authority=12) |
 | Hollandse Delta | Level controlled | | [40](../viewer.qmd#authority=40) |
 | Rijnland | Level controlled | | [13](../viewer.qmd#authority=13) |

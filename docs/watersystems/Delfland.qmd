@@ -1,0 +1,57 @@
+# Delfland
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=15)
+
+## Systeembeschrijving
+Het beheersgebied van Delfland (circa 40.000 ha) ligt tussen Den Haag, Delft, Rotterdam-west en het Westland. Een groot deel is stedelijk gebied en glastuinbouw, waardoor het verhard oppervlak groot is en de afvoer zeer snel op neerslag reageert. Het watersysteem bestaat uit één boezem, de `Delflandse boezem`, met de polders en het boezemland die daarop afwateren.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins en de gemalen, inlaten en sluizen zijn Pumps en Outlets die op het streefpeil sturen.
+
+### Delflandse boezem
+De boezem is een stelsel van vlieten, vaarten en kanalen, onder andere de `Vliet`, de `Schie` en de vaarten in het Westland, met een wateroppervlak van circa 714 ha. Het boezempeil is NAP -0,43 m. Het boezemland, dat vrij op de boezem afwatert, is circa 9.000 ha; de rest bestaat uit polders die met gemalen op de boezem uitslaan. De kuststrook van het Westland en Den Haag ligt hoger dan de boezem en watert bij hevige neerslag ook af op de boezem.
+
+**Afvoer:**
+
+- Met boezemgemalen naar de `Noordzee`: gemaal `Scheveningen` en gemaal `J.J.J.M. van der Burg` (Vlotwatering, Monster). Het gemaal bij Monster draait dagelijks voor doorspoeling tegen zoute kwel.
+- Naar de `Nieuwe Waterweg`: gemaal `Westland` en gemaal `Mr. Dr. C.P. Zaayer` (Maassluis).
+- Naar de `Nieuwe Maas`: het `Schiegemaal` en gemaal `Parksluizen` (Rotterdam). Gemaal Parksluizen wordt bij wateroverlast als laatste ingezet; in de zomer wordt het ingezet om brak water uit de scheepvaartsluis terug te malen.
+- Sinds 2000 is de capaciteit van de boezemgemalen in het project ABCDelfland vergroot van circa 50 naar circa 110 m³/s.
+- In het model stoppen de poldergemalen bij 20 cm boven boezempeil (NAP -0,23 m).
+
+**Aanvoer:**
+
+- Het belangrijkste aanvoerpunt is het `Brielse Meer`: inlaatgemaal `Winsemius` pompt daar water op, dat via een leiding naar de boezem bij gemaal Westland gaat. Circa 90% van het ingelaten water komt hiervandaan, vanwege de goede kwaliteit.
+- Vanuit `Rijnland` kan water worden ingelaten bij inlaatgemaal `Mr. Dr. Th.F.J.A. Dolk` (Leidschendam). Een minimale aanvoer van 2 m³/s vanuit Rijnland is gegarandeerd.
+- Bij hoge rivierafvoer, wanneer het chloridegehalte in de Nieuwe Maas laag is, kan ook water onder vrij verval worden ingelaten bij het Schiegemaal.
+- Bij extreme droogte ontvangt Delfland water uit de Klimaatbestendige Wateraanvoer (KWA) vanuit het Amsterdam-Rijnkanaal en de Lek, via Rijnland.
+- Het ingelaten water wordt vooral gebruikt voor peilbeheer, voor doorspoeling tegen verzilting (de glastuinbouw stelt hoge eisen aan het zoutgehalte) en om brak water bij de sluizen aan de Nieuwe Maas terug te malen.
+
+**Doorvoer naar Schieland:** via de `Bergsluis` kan water worden doorgevoerd naar Schieland en de Krimpenerwaard. In droge perioden is een minimale doorvoer van 1 m³/s afgesproken (KWA); in natte perioden alleen als Schieland daar ruimte voor heeft. Er gaat geen water van Schieland naar Delfland.
+
+### Waterverdeling
+Bij dreigend watertekort kan Delfland een beroep doen op het waterakkoord Delfland-Rijnland, en kan Schieland en de Krimpenerwaard een beroep doen op het waterakkoord met Delfland. In een reguliere zomer is het aanbod uit het Brielse Meer ruim voldoende; de KWA wordt in het huidige klimaat circa eens per tien jaar ingezet.
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                    | code |   node_id | functie  |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:----------------------------------------|:-----|----------:|:---------|-----------------:|----------------:|
+| Gemaal Westland                         |      |       376 | uitlaat  |              0   |            24   |
+| Gemaal Zaayer (Maassluis)               |      |       271 | uitlaat  |              0   |            17.7 |
+| Gemaal Zaayer (Maassluis)               |      |       418 | uitlaat  |              0   |            17.7 |
+| Gemaal Scheveningen                     |      |       248 | uitlaat  |              0   |            11.9 |
+| Gemaal J.J.J.M. van der Burg (Monster)  |      |       490 | uitlaat  |              0   |             6   |
+| Schiegemaal                             |      |       435 | uitlaat  |              0   |             8.3 |
+| Gemaal Parksluizen                      |      |       360 | uitlaat  |              0   |            11.9 |
+| Gemaal Dolk (afvoer naar Rijnland)      |      |       433 | uitlaat  |              0   |             6.77 |
+| Inlaatgemaal Mr. Dr. Th.F.J.A. Dolk     |      |       569 | inlaat   |              9   |             0   |
+| Gemaal Winsemius                        |      |       460 | inlaat   |              4   |             0   |
+| Inlaat Bergsluis (naar Schieland)       |      |       586 | doorlaat |             11.2 |             0   |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Delfland geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel E, hoofdstuk 38)](https://nhi.nu/documents/236/Distributiemodel_deel_E_Delfland_en_Dommel_2009.pdf)
+- [Visie toekomstbestendig beheer boezemsysteem (Delfland)](https://www.hhdelfland.nl/publish/library/50/visie_toekomstbestendig_beheer_boezemsysteem.pdf)
+- [Toekomstbestendige zoetwatervoorziening Delfland 2050](https://delfland.bestuurlijkeinformatie.nl/Document/View/01043b18-3f84-4e71-a9be-2329c4322d13)
