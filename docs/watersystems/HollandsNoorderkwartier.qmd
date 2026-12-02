@@ -1,0 +1,104 @@
+# Hollands Noorderkwartier
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=12)
+
+## Systeembeschrijving
+Het beheersgebied van Hollands Noorderkwartier omvat Noord-Holland boven het Noordzeekanaal en Texel. Het bestaat grotendeels uit polders die uitslaan op drie boezemsystemen: de `Schermerboezem`, de `VRNK-boezem` (Verenigde Raaksmaats- en Niedorperkoggeboezem) en de `Amstelmeerboezem`. Daarnaast zijn er grote gebieden die rechtstreeks op het IJsselmeer, het Markermeer, het Noordzeekanaal of de Waddenzee uitslaan: de `Wieringermeer`, het oostelijk deel van `West-Friesland`, delen van `Waterland` en `Texel`.
+
+Het water voor de wateraanvoer komt uit het IJsselmeer en het Markermeer. In droge perioden is de watervraag van HHNK uit het IJsselmeergebied maximaal circa 40 m³/s.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins en de gemalen, inlaten en sluizen zijn Pumps en Outlets die op het streefpeil sturen.
+
+| boezem            | streefpeil  | afwaterend oppervlak |
+|:------------------|:------------|---------------------:|
+| Schermerboezem    | NAP -0,50 m |            71.000 ha |
+| VRNK-boezem       | NAP -0,60 m |   circa 10.000 ha    |
+| Amstelmeerboezem  | NAP -0,40 m |            34.000 ha |
+
+### Schermerboezem
+De Schermerboezem is een stelsel van ringvaarten en kanalen met het `Noordhollandsch Kanaal` als belangrijkste watergang, circa 56 km van noord naar zuid. Het peil wordt gehandhaafd binnen NAP -0,70 m en NAP -0,30 m, gemeten bij Spijkerboor.
+
+**Afvoer:**
+
+- Circa tweederde van de afvoer gaat via boezemgemaal `De Helsdeur` in Den Helder (malen en spuien) naar de `Waddenzee`, circa eenderde via het `Zaangemaal` in Zaandam naar het `Noordzeekanaal`.
+- Daarnaast slaat boezemgemaal `C. Mantel` bij Schardam uit op het `Markermeer`, en kan bij Monnickendam worden uitgeslagen op de `Gouwzee`.
+- Bij een te hoog boezempeil geldt een gefaseerde maalbeperking voor de polders: eerst de veenweidegebieden (vanaf NAP -0,15 m), daarna akkerbouw, bollenteelt en stedelijk gebied, tot een algehele maalstop bij NAP 0,00 m. In het model stoppen de poldergemalen bij NAP -0,30 m.
+- Wind geeft enkele decimeters verschil in waterstand tussen het noordelijke en het zuidelijke deel van de boezem.
+
+**Aanvoer:**
+
+- Water wordt ingelaten uit het `Markermeer` via de Hornsluis (Lutje Schardam), de Noorder- en Zuidersluis (Schardam), de Zeesluis (Edam) en de Duikersluis (Monnickendam), en in het model ook vanuit het Noordzeekanaal bij Nauerna.
+- Vanuit de Schermerboezem wordt water doorgevoerd naar de VRNK-boezem bij Rustenburg en Noord-Scharwoude.
+- Bij een tekort worden eerst het Zaangemaal en de Helsdeur stilgezet, en wordt daarna de aanvoer naar de polders beperkt. Bij NAP -0,65 m op de Schermerboezem worden de inlaten naar de polders gesloten.
+
+### VRNK-boezem
+De VRNK-boezem ligt grofweg tussen Kolhorn, Sint Maarten, Oudkarspel en Rustenburg. Het peil is NAP -0,60 m, gemeten bij Rustenburg, binnen NAP -0,70 m en NAP -0,50 m.
+
+**Afvoer:** de VRNK-boezem wordt bemalen door gemaal `De Waakzaamheid` in Kolhorn, dat uitslaat op de Amstelmeerboezem.
+
+**Aanvoer:** water komt vanuit de Schermerboezem. Vanuit de VRNK-boezem wordt ook water ingelaten in de polders van West-Friesland die op het IJsselmeer en Markermeer uitslaan.
+
+### Amstelmeerboezem
+**Afvoer:** de Amstelmeerboezem voert af op de `Waddenzee` via de uitwateringssluis en het gemaal `Oostoever`.
+
+**Aanvoer:** water wordt ingelaten uit het `IJsselmeer` via de `Stontelerkeersluis` bij Den Oever. De Amstelmeerboezem is plaatselijk brak; tussen de Amstelmeerboezem en de Schermerboezem ligt de Kooysluis.
+
+### Wieringermeer
+De Wieringermeer bestaat uit vier peilafdelingen en slaat rechtstreeks uit met gemaal `Leemans` (Den Oever) en gemaal `Lely` (Medemblik). Vanwege de zoute kwel wordt bij voorkeur gemaal Leemans naar de Waddenzee ingezet (circa 80% van de afvoer); bij hoog tij gaat het water naar het IJsselmeer. Gemaal Lely slaat uit op het IJsselmeer.
+
+Water wordt vooral ingelaten uit de Amstelmeerboezem (noordwesten) en met particuliere hevels uit het IJsselmeer (oosten), van april tot september voor beregening van de bollenteelt. Zonder beregening is de kwel voldoende om het peil te handhaven.
+
+### West-Friesland
+De polders van West-Friesland wateren af op vier manieren:
+
+- Polder Ursem op de Schermerboezem;
+- zes polders (onder andere Obdam, Wogmeer, Hensbroek, Kaagpolder) op de VRNK-boezem;
+- de polders Westerkogge, Oosterpolder en Drieban (zuidelijk deel) op het `Markermeer`;
+- de overige polders (noordelijk deel) via de gemalen `Vier Noorder Koggen` en `Grootslag` op het `IJsselmeer`.
+
+De polders die op het IJsselmeer en Markermeer uitslaan, laten ook water in uit het IJsselmeer en Markermeer, vooral voor beregening en nachtvorstbestrijding in de fruitteelt. Het water van de inlaat bij Westerkogge kan worden doorgevoerd naar het noordelijk deel. De stad Hoorn kan worden doorgespoeld met water uit het Markermeer.
+
+### Waterland en Zaanstreek
+De polders ten noorden van Amsterdam slaan uit op de Schermerboezem, het `Noordzeekanaal`, het IJ, de `Gouwzee` en het `Markermeer`, onder andere met de gemalen `Kadoelen`, `De Poel` en `Overtoom`. Ze laten water in uit dezelfde wateren.
+
+### Texel
+Texel slaat uit op de `Waddenzee`, onder andere met de gemalen `Eijerland`, `Krassekeet`, `De Schans`, `Dijkmanshuizen` en `Prins Hendrik`.
+
+### Waterverdeling
+De waterverdeling in tijden van tekort is vastgelegd in de bestuursovereenkomst Waterverdeling regio IJsselmeergebied, de Strategie Waterverdeling HHNK (2024) en het Waterakkoord Noordzeekanaal en Amsterdam-Rijnkanaal (2022). De watervraag van HHNK in de verdringingsreeks is maximaal circa 40 m³/s, waarvan het grootste deel voor beregening van akkerbouw (16,8 m³/s) en peilhandhaving (12,2 m³/s). Voor tijdelijke beregening van kapitaalintensieve teelten is 5 m³/s beschikbaar.
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                  | code        |   node_id | functie  |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:--------------------------------------|:------------|----------:|:---------|-----------------:|----------------:|
+| C. Mantel                             | KGM-JI-2    |      1264 | uitlaat  |             0    |           33.33 |
+| De Helsdeur                           | KGM-Q-29234 |      1246 | uitlaat  |             0    |           60    |
+| De Waakzaamheid                       | KGM-A-368   |      1136 | doorlaat |             0    |           30    |
+| Grootslag                             | KGM-Q-31652 |       431 | uitlaat  |             0    |           19.67 |
+| Kolhorn                               | KGM-A-955   |      1064 | doorlaat |             0    |            5.6  |
+| Leemans (afdeling 1)                  | KGM-A-371   |       747 | uitlaat  |             0    |            4.9  |
+| Leemans (afdeling 3)                  | KGM-JF-44   |      1038 | uitlaat  |             0    |            7.3  |
+| Lely (afdeling 2)                     | KGM-JF-46   |      1054 | uitlaat  |             0    |            7.5  |
+| Lely (afdeling 3)                     | KGM-A-393   |       429 | uitlaat  |             0    |            7.5  |
+| Lely (afdeling 4)                     | KGM-JF-45   |      1084 | uitlaat  |             0    |            7.5  |
+| Monnickendam                          |             |      1432 | uitlaat  |             0    |           20    |
+| Monnickendam (aanvoer)                |             |      1430 | inlaat   |            20    |            0    |
+| Oostoever (gemaal)                    | KGM-Q-29235 |      1242 | uitlaat  |             0    |           24    |
+| Oostoever (uitwateringssluis)         |             |      1420 | uitlaat  |             0    |           48.1  |
+| Vier Noorder Koggen (hoog)            | KGM-Q-31673 |      1169 | uitlaat  |             0    |           13.16 |
+| Vier Noorder Koggen (laag)            | KGM-JL-2082 |       825 | uitlaat  |             0    |           11.98 |
+| Zaangemaal                            | KGM-Q-20230 |      1145 | uitlaat  |             0    |           40    |
+| Inlaat Edam                           |             |       581 | inlaat   |             9.47 |            0    |
+| Inlaat Nauerna (Noordzeekanaal)       |             |      1436 | inlaat   |            13.3 |            0    |
+| Inlaten Schardam (4 kunstwerken)      |             |  328, 1068, 1112, 1301 | inlaat | 4 × 22.1 | 0 |
+| Stontelerkeersluis (4 kunstwerken)    |             |  651, 1080, 1126, 1280 | inlaat | 4 × 30.2 | 0 |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Hollands Noorderkwartier geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel A, hoofdstuk 4)](https://nhi.nu/documents/68/Distributiemodel_deel_A_Friesland_en_Noord-Holland_2009.pdf)
+- [Toelichting peilbesluit Schermerboezem en VRNK-boezem (2013)](https://www.hhnk.nl/_flysystem/media/schermerboezem_en_vrnk-boezem.pdf)
+- [Strategie Waterverdeling HHNK (2024)](https://cuatro.sim-cdn.nl/hhnk/uploads/strategie_waterverdeling_hhnk_2024.pdf)
+- [Bestuursovereenkomst Waterverdeling regio IJsselmeergebied (2022)](https://www.hunzeenaas.nl/app/uploads/2022/02/Bestuursovereenkomst-regio-IJsselmeergebied-1.pdf)
