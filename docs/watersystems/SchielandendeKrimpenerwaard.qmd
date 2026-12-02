@@ -1,0 +1,94 @@
+# Schieland en de Krimpenerwaard
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=39)
+
+## Systeembeschrijving
+Het beheersgebied van Schieland en de Krimpenerwaard (circa 34.000 ha) bestaat uit twee delen die door de `Hollandsche IJssel` worden gescheiden: `Schieland` (circa 20.000 ha), globaal tussen Rotterdam, Zoetermeer, Gouda en Capelle aan den IJssel, en de `Krimpenerwaard` (circa 13.500 ha), tussen de Hollandsche IJssel, de Lek en de Vlist. Schieland heeft twee kleine boezems, de `Rotteboezem` en de `Ringvaartboezem`, met een boezemoppervlak van samen circa 245 ha. De Krimpenerwaard heeft geen boezem: de peilgebieden slaan met enkele grote gemalen rechtstreeks uit op de rivieren.
+
+Kwantitatief is er zelden een watertekort. Het knelpunt in droge perioden is het chloridegehalte van het buitenwater: bij een te hoog zoutgehalte in de Nieuwe Maas en de Hollandsche IJssel wordt daar geen water meer ingelaten.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins en de gemalen, inlaten en sluizen zijn Pumps en Outlets die op het streefpeil sturen.
+
+### Rotteboezem
+De Rotteboezem ligt in het westen van Schieland en bestaat uit de `Rotte` en de aangesloten boezemwateren, met circa 180 ha wateroppervlak. In het model is het boezempeil NAP -1,20 m.
+
+**Afvoer:**
+
+- Boezemgemaal `Mr. U.G. Schilthuis` slaat de Rotte via ondergrondse leidingen uit op de `Nieuwe Maas` (circa 22 m³/s).
+- Op de Rotte slaan onder andere de poldergemalen `De Kooi` (Polder Bleiswijk), `Binnenwegse Polder`, `De Wilde Veenen`, `ir. J.J. de Graeff` (Tweemanspolder), `Ommoord`, `Berg & Broekseverlaat` en `ir. J.M. Leemhuis-Stout` (Eendragtspolder) uit.
+- Bij hoogwater op de Nieuwe Maas wordt Schilthuis stilgelegd en vangt de Rotte de uitmaling van de polders op met een peilstijging. In het model stoppen de poldergemalen bij NAP -1,00 m.
+
+**Aanvoer:**
+
+- Gemaal Schilthuis kan ook water uit de Nieuwe Maas inlaten.
+- Als het water in de Nieuwe Maas te zout is, wordt de Rotte gevoed vanuit de Ringvaart: via gemaal Abraham Kroes, de Ringvaart en gemaal Leemhuis-Stout. Dit gebeurt vrijwel jaarlijks.
+- Bij aanhoudende droogte wordt water ingelaten vanuit de `Delflandse boezem` via de `Bergsluis` in Rotterdam (zie [Delfland](Delfland.qmd)). Bij de Bergsluis wordt een gemaal gebouwd dat water in beide richtingen kan verplaatsen.
+
+### Ringvaartboezem
+De Ringvaartboezem is de `Ringvaart van de Zuidplaspolder` (circa 34 km), in het oosten van Schieland. Het streefpeil is NAP -2,15 m (peilbesluit), met een bandbreedte van NAP -2,30 m tot NAP -2,05 m. In het model is het boezempeil NAP -2,30 m.
+
+**Afvoer:**
+
+- Boezemgemaal `Abraham Kroes` bij Moordrecht slaat de Ringvaart uit op de `Hollandsche IJssel`. In hetzelfde gebouw staat het poldergemaal dat het zuidelijk deel van de `Zuidplaspolder` rechtstreeks uitslaat op de Hollandsche IJssel. Samen hebben ze een capaciteit van circa 18 m³/s.
+- Op de Ringvaart slaan de gemalen `Mr. P.D. Kleij` en `Zuidplas` (Zuidplaspolder) uit. In het model stoppen de poldergemalen bij NAP -2,10 m.
+
+**Aanvoer:** water wordt ingelaten uit de Hollandsche IJssel bij de `Snelle Sluis`, naast gemaal Abraham Kroes. Vanuit de Ringvaart worden de Zuidplaspolder, Polder Prins Alexander en enkele andere polders van water voorzien.
+
+### Polders langs de rivieren
+Enkele polders in Schieland slaan rechtstreeks uit op de rivieren: op de Hollandsche IJssel onder andere `Hitland`, `Middelwatering` en `Oostgaarde`, op de Nieuwe Maas `Aquarivium`, en op de `Gouwe` (Rijnland) de `Oostpolder` bij Gouda. Langs de Hollandsche IJssel wordt ook op kleine schaal water ingelaten.
+
+### Krimpenerwaard
+De Krimpenerwaard bestaat uit polders zonder boezem, met peilen tussen circa NAP -2,4 m en NAP -1,9 m. Overtollig water wordt tussen de peilgebieden met stuwen doorgevoerd naar de gemalen.
+
+**Afvoer:**
+
+- Het zuidoostelijk deel, inclusief Bergambacht, slaat met `gemaal Krimpenerwaard` (Bergambacht) uit op de `Lek`.
+- Het overige deel slaat uit op de `Hollandsche IJssel`, onder andere met `gemaal M. Verdoold Cz` (circa 5.300 ha), `gemaal Johannes Veurink` (Krimpen aan den IJssel) en `gemaal De Nesse`.
+- Het historische centrum van Schoonhoven watert onder vrij verval af.
+
+**Aanvoer:**
+
+- Water wordt vooral ingelaten uit de `Lek`, bij gemaal Krimpenerwaard en bij Schoonhoven, en daarnaast uit de Vlist en de Hollandsche IJssel (onder andere bij Krimpen aan den IJssel en bij Gouda).
+- In droge perioden wordt de Hollandsche IJssel gemeden, vanwege de zouttong. Met water uit de Lek dat door de Krimpenerwaard naar de Hollandsche IJssel wordt gevoerd, kan de zouttong worden teruggedrongen. Met de buurwaterschappen wordt gewerkt aan de `Robuuste Doorvoerroute Krimpenerwaard`.
+
+### Waterverdeling
+De Rotte kan in droge perioden water ontvangen vanuit Delfland via de Bergsluis; er is een minimale doorvoer van 1 m³/s afgesproken (KWA). Daarnaast is HHSK betrokken bij de afspraken over de wateraanvoer in West-Nederland via de Hollandsche IJssel en de Lek.
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                    | code    |   node_id | functie  |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:----------------------------------------|:--------|----------:|:---------|-----------------:|----------------:|
+| Gemaal Mr. U.G. Schilthuis              |         |       749 | uitlaat  |             0    |           22.5  |
+| Gemaal Abraham Kroes (Ringvaart)        |         |       726 | uitlaat  |             0    |           10.33 |
+| Gemaal Abraham Kroes (Zuidplaspolder)   | KGM-1   |       724 | uitlaat  |             0    |            3.83 |
+| Gemaal Verdoold (in model: Middelblok)  | KGM-118 |       166 | uitlaat  |             0    |           10    |
+| Gemaal Krimpenerwaard                   |         |       745 | uitlaat  |             0    |            6.67 |
+| Gemaal Johannes Veurink                 |         |       728 | uitlaat  |             0    |            5    |
+| Gemaal Hitland                          |         |       370 | uitlaat  |             0    |            1.58 |
+| Gemaal Middelwatering                   | KGM-69  |       176 | uitlaat  |             0    |            1.5  |
+| Gemaal Aquarivium                       | KGM-8   |       350 | uitlaat  |             0    |            1.37 |
+| Gemaal Oostgaarde                       | KGM-79  |       351 | uitlaat  |             0    |            0.83 |
+| Gemaal De Nesse                         | KGM-222 |       367 | uitlaat  |             0    |            0.69 |
+| Gemaal Oostpolder                       | KGM-238 |       178 | uitlaat  |             0    |            0.6  |
+| Gemaal De Kooi                          | KGM-27  |       248 | doorlaat |             0    |            7.5  |
+| Gemaal Mr. P.D. Kleij                   | KGM-71  |       354 | doorlaat |             0    |            5.17 |
+| Gemaal Zuidplas                         | KGM-128 |       360 | doorlaat |             0    |            4.53 |
+| Gemaal ir. J.M. Leemhuis-Stout          | KGM-49  |       369 | doorlaat |             0    |            2.25 |
+| Inlaat Snelle Sluis (Ringvaart)         |         |       313 | inlaat   |             2.76 |            0    |
+| Inlaat bij gemaal Schilthuis            |         |       740 | inlaat   |             0.42 |            0    |
+| Inlaat Nieuwe Maas (Rotte)              |         |       738 | inlaat   |             0.31 |            0    |
+| Inlaat Lek bij gemaal Krimpenerwaard    |         |       743 | inlaat   |             3.33 |            0    |
+| Inlaat Vlist (Bergambacht)              |         |       490 | inlaat   |             3.33 |            0    |
+| Inlaat Hollandsche IJssel bij Gouda     |         |       185 | inlaat   |             3.11 |            0    |
+| Inlaat Krimpen aan den IJssel           |         |       495 | inlaat   |             2.1  |            0    |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Schieland en de Krimpenerwaard geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel B, hoofdstukken 9 en 10)](https://nhi.nu/documents/233/Distributiemodel_deel_B_West_Nederland_2009.pdf)
+- [Toelichting peilbesluit Ringvaart](https://www.schielandendekrimpenerwaard.nl/wat-doen-we/zorg-voor-voldoende-water/peilbesluiten-schieland-en-de-krimpenerwaard/peilbesluit-ringvaart/toelichting-peilbesluit-ringvaart/)
+- [Toelichting peilbesluiten Krimpenerwaard](https://www.schielandendekrimpenerwaard.nl/wat-doen-we/zorg-voor-voldoende-water/peilbesluiten-schieland-en-de-krimpenerwaard/peilbesluit-den-hoek-en-schuwacht/toelichting-peilbesluiten-krimpenerwaard/)
+- De gemaalpagina's van Schieland en de Krimpenerwaard, onder andere [gemaal Abraham Kroes](https://www.schielandendekrimpenerwaard.nl/wat-doen-we/zorg-voor-voldoende-water/gemaal-abraham-kroes/) en [gemaal Mr. U.G. Schilthuis](https://www.schielandendekrimpenerwaard.nl/wat-doen-we/zorg-voor-voldoende-water/gemaal-mr-ug-schilthuis/)
+- [Extra water inlaten via de Bergsluis (2026)](https://www.schielandendekrimpenerwaard.nl/actueel/nieuws/extra-water-inlaten-via-de-bergsluis/)
