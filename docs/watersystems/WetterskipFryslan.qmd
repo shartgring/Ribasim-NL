@@ -1,0 +1,79 @@
+# Wetterskip Fryslân
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=2)
+
+## Systeembeschrijving
+Het beheersgebied van Wetterskip Fryslân bestaat grotendeels uit polders en vrij afwaterend land rond één grote boezem: de `Friese boezem`. Daarnaast zijn er gebieden die rechtstreeks op de Waddenzee of het Lauwersmeer afwateren en de Waddeneilanden.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins, en de gemalen, inlaten en sluizen zijn Pumps en Outlets die op het streefpeil sturen.
+
+### Friese boezem
+Op de Friese boezem wateren circa 291.000 ha af. Het boezemoppervlak is circa 14.000 ha, waarvan 70% in het zuidwestelijke merengebied. Het streefpeil van de boezem is NAP -0,52 m. De boezem omvat ook de hoofdvaarwegen van Rijkswaterstaat, zoals het `Prinses Margrietkanaal` en het `Van Harinxmakanaal`.
+
+Het gebied dat op de boezem afwatert bestaat uit:
+
+- het boezemland, dat vrij op de boezem afwatert;
+- het gestuwde gebied in het zuidoosten, de beekdalen vanuit Drenthe;
+- het bemalen gebied, circa 201.000 ha in 500 tot 600 polders, die met poldergemalen op de boezem uitslaan.
+
+**Afvoer:**
+
+- Bij normale omstandigheden wordt de boezem onder vrij verval gespuid via de `Dokkumer Nieuwe Zijlen` (naar het `Lauwersmeer`), de `Friese sluis Zoutkamp` (naar het `Lauwersmeer`) en de `Tsjerk Hiddessluizen` bij Harlingen (naar de `Waddenzee`). Het Lauwersmeer loost via de Cleveringsluizen op de Waddenzee (zie [Noorderzijlvest](Noorderzijlvest.qmd)).
+- Bij een hoger boezempeil worden de boezemgemalen ingezet: eerst het `J.L. Hooglandgemaal` bij Stavoren, daarna het `ir. D.F. Woudagemaal` bij Lemmer. Beide slaan uit op het `IJsselmeer`.
+- In het model sturen al deze kunstwerken op het boezempeil: de spuisluizen gaan open vanaf streefpeil (NAP -0,52 m) en de boezemgemalen slaan aan vanaf NAP -0,47 m, met volle capaciteit vanaf NAP -0,42 m.
+- In het zomerhalfjaar wordt zo min mogelijk gespuid met de Tsjerk Hiddessluizen, om de chlorideconcentratie op de boezem te beperken.
+- In extreem natte perioden geldt een maalbeperking voor de polders bij een boezempeil van 20 cm boven streefpeil (NAP -0,32 m). In het model stoppen de poldergemalen bij dit peil.
+- Bij zuidwestenwind kunnen de keersluizen in de `Slachtedyk` het zuidwestelijke deel van de boezem afsluiten van het noordoostelijke deel, om opwaaiing te beperken.
+
+**Aanvoer:**
+
+- Water wordt ingelaten uit het `IJsselmeer` bij de `Teroelsterkolk` (bij het Woudagemaal, Lemmer), bij `Tacozijl` en bij de `Johan Frisosluis` (bij het Hooglandgemaal, Stavoren). Daarnaast wordt een kleine hoeveelheid ingelaten via de `sluis bij Makkum` en bij `Hindeloopen`, onder andere tegen verzilting en bruinrot.
+- In het model gaan de inlaten open zodra het boezempeil onder streefpeil zakt, en is hun capaciteit volledig beschikbaar vanaf circa 3 tot 13 cm onder streefpeil.
+- Via de Friese boezem wordt IJsselmeerwater doorgevoerd naar Groningen bij `Gaarkeuken` (maximaal circa 24 m³/s) en naar de Noordoostpolder bij `Kuinre`. De doorvoer naar Groningen is vastgelegd in het Waterakkoord Noord. Gaarkeuken is opgenomen in het model van [Noorderzijlvest](Noorderzijlvest.qmd).
+- Vanuit Drents Overijsselse Delta wordt water ingelaten in de bovenste stuwpanden in het zuidoosten.
+- Bij harde noordoostenwind of op aanwijzing van Rijkswaterstaat kan de inlaat uit het IJsselmeer worden beperkt; dan wordt ook de doorvoer naar Groningen beperkt.
+
+### Het Bildt en Roptazijl
+Het noordwestelijke deel van Friesland watert niet af op de boezem maar direct op de `Waddenzee`. Het bestaat uit twee bemalingsgebieden:
+
+- `Het Bildt` wordt bemalen door gemaal `H.G. Miedema` (Zwarte Haan).
+- `Roptazijl` wordt bemalen door gemaal `Ropta`.
+
+Voor verziltingsbestrijding en beregening laten beide gebieden water in uit de Friese boezem, van half maart tot half september: Het Bildt bij `Oude Leye` en `Wier` (samen circa 4,5 m³/s), Roptazijl bij onder andere `Dongjum`, `Tzummarum`, `Herbayum` en de `Kolthofpolder` (samen circa 1,4 m³/s). Het ingelaten water wordt door de hoofdwatergangen geleid en bij het gemaal weer uitgeslagen.
+
+### Dongeradeel
+Het gebied ten westen van het Lauwersmeer watert af op het `Lauwersmeer` met gemaal `Dongerdielen` en onder vrij verval. Het laat water in uit de Friese boezem. Bij een hoog Lauwersmeerpeil geldt een maalbeperking. Dit gebied is ook beschreven bij [Noorderzijlvest](Noorderzijlvest.qmd).
+
+### Waddeneilanden
+De Waddeneilanden Vlieland, Terschelling, Ameland en Schiermonnikoog zijn opgenomen met hun eigen peilgebieden, die met kleine gemalen en uitlaten afwateren op de Waddenzee.
+
+### Waterverdeling
+De waterverdeling in tijden van tekort is vastgelegd in de bestuursovereenkomst Waterverdeling regio IJsselmeergebied en het Waterakkoord Noord (2004), dat de aanvoer van IJsselmeerwater via Fryslân naar Noorderzijlvest, Hunze en Aa's en de Noordoostpolder regelt. De watervraag van Wetterskip Fryslân in de verdringingsreeks is maximaal 43,1 m³/s, waarvan het grootste deel voor peilhandhaving (11,0 m³/s), peilhandhaving van boezems (10,5 m³/s) en beregening en doorspoeling (7,0 m³/s).
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                | code       |   node_id | functie                |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:------------------------------------|:-----------|----------:|:-----------------------|-----------------:|----------------:|
+| Dokkumer Nieuwe Zijlen schutsluis   |            |      3898 | uitlaat                |             0    |           12    |
+| Dokkumer Nieuwe Zijlen stuw         |            |      3900 | uitlaat                |             0    |           22    |
+| Dongerdielen                        | KGM0000166 |      1454 | uitlaat                |             0    |           15.2  |
+| Friese sluis Zoutkamp               |            |      2943 | uitlaat                |             0    |          194    |
+| H.G. Miedema (Zwarte Haan)          | KGM0000152 |      2064 | uitlaat                |             0    |           10.5  |
+| Hindeloopen                         |            |      2782 | inlaat                 |             0.78 |            0    |
+| Inlaat Johan Friso sluis            |            |      3896 | inlaat                 |            33    |            0    |
+| Inlaat Tacozijl                     |            |      3022 | inlaat                 |            23    |            0    |
+| Inlaat Teroelsterkolk               |            |      3891 | inlaat                 |            46    |            0    |
+| J.L. Hooglandgemaal                 |            |      3893 | uitlaat                |             0    |          116    |
+| Ropta - Dijksvaart                  | KGM0003006 |      3708 | uitlaat                |             0    |            7.67 |
+| Ropta - Roptavaart                  | KGM0000153 |      2750 | uitlaat                |             0    |            7.67 |
+| Sluis Makkum                        |            |      3889 | inlaat                 |             1.37 |            0    |
+| Tsjerk Hiddessluizen (Harlingen)    |            |      3040 | uitlaat                |             0    |           30    |
+| ir. D.F. Woudagemaal                | KGM0000014 |      2435 | uitlaat                |             0    |           72    |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Wetterskip Fryslân geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel A, hoofdstuk 3)](https://nhi.nu/documents/68/Distributiemodel_deel_A_Friesland_en_Noord-Holland_2009.pdf)
+- [Bestuursovereenkomst Waterverdeling regio IJsselmeergebied (2022)](https://www.hunzeenaas.nl/app/uploads/2022/02/Bestuursovereenkomst-regio-IJsselmeergebied-1.pdf)
