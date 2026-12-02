@@ -1,0 +1,120 @@
+# Hollandse Delta
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=40)
+
+## Systeembeschrijving
+Het beheersgebied van Hollandse Delta bestaat uit de Zuid-Hollandse eilanden: `IJsselmonde`, `Voorne-Putten` met Rozenburg, de `Hoeksche Waard`, het `Eiland van Dordrecht` en `Goeree-Overflakkee`. Elk eiland is omringd door rijkswateren, zoals de Nieuwe Maas, de Oude Maas, het Spui, het Haringvliet, het Hollandsch Diep, de Dordtsche Kil, de Merwedes, het Volkerak en de Grevelingen. Er is geen boezem die het hele gebied verbindt. De meeste polders slaan met een eigen gemaal rechtstreeks uit op het omliggende rijkswater, en laten daar onder vrij verval of met hevels ook water uit in.
+
+Wateraanvoer is vooral nodig voor peilhandhaving en voor doorspoeling tegen verzilting. Het knelpunt is het chloridegehalte: bij een zouttong op de rivieren of een te zout Haringvliet wordt het inlaten beperkt.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins en de gemalen, inlaten en sluizen zijn Pumps en Outlets die op het streefpeil sturen.
+
+### Voorne-Putten en Rozenburg
+Voorne-Putten heeft twee centrale wateren: het `Kanaal door Voorne` (afvoer) en de `Bernisse` met het `Brielse Meer` (aanvoer).
+
+**Afvoer:**
+
+- Gemaal `Trouw` slaat Groot Voorne West en Klein Voorne West uit op het Kanaal door Voorne, en gemaal `Noordermeer` doet dat voor Voorne Oost.
+- Aan de Haringvlietzijde van het kanaal slaat gemaal `Gorzeman` (Hellevoetsluis) het water uit op het `Haringvliet`.
+- Gemaal `Oudenhoorn` loost alleen in natte perioden rechtstreeks op het Haringvliet.
+- Putten slaat uit op het `Spui` (onder andere de gemalen `De Volharding` en `Putten`) en op de `Oude Maas` (onder andere `De Leeuw van Putten`).
+- Rozenburg slaat met gemaal `Rozenburg` uit op het `Calandkanaal`.
+
+**Aanvoer:**
+
+- Via de `Bernisse inlaatsluis` wordt water ingelaten uit het Spui. De Bernisse (peil circa NAP 0,00 m) voert dit water naar het Brielse Meer, en voedt onderweg Voorne Oost en Putten via een groot aantal kleine inlaten.
+- Vanuit het Brielse Meer wordt water ingelaten naar Groot en Klein Voorne West (onder andere bij Molenhaven en Zwartewaal).
+- Het Brielse Meer levert ook water aan Delfland (via inlaatgemaal Winsemius, zie [Delfland](Delfland.qmd)) en aan de industrie in Europoort. Overtollig water uit het Brielse Meer wordt gespuid op het Hartelkanaal.
+- Doorspoeling is belangrijk: 70 à 80% van het ingelaten water wordt gebruikt om de polders door te spoelen tegen chloride, fosfaat en nitraat.
+
+### IJsselmonde
+IJsselmonde wordt omsloten door de Nieuwe Maas, de Oude Maas en de Noord en is grotendeels stedelijk gebied (Rotterdam-Zuid, Barendrecht, Ridderkerk en Zwijndrecht). Er is geen boezem.
+
+**Afvoer:** de polders slaan uit op de `Nieuwe Maas` (onder andere `Oud- en Nieuw Reyerwaard` en de gemalen in Rotterdam-Zuid), de `Oude Maas` (onder andere `De Hooge Nesse` en `Breeman`) en de `Noord` (onder andere `Donkersloot`).
+
+**Aanvoer:** water wordt vooral met hevels en bij de gemalen ingelaten uit de Oude Maas, de Noord en de Nieuwe Maas. Het water van de Oude Maas heeft de voorkeur vanwege de kwaliteit. Bij een chlorideconcentratie boven 250 mg/l wordt het inlaten gestaakt.
+
+### Hoeksche Waard
+De polders van de Hoeksche Waard wateren grotendeels rechtstreeks af op de omliggende rivieren. Een aantal polders in het midden van het eiland slaat uit op de `Binnenbedijkte Maas`, die wordt uitgeslagen op de Oude Maas.
+
+**Afvoer:**
+
+- Op de `Oude Maas`: onder andere gemaal `De Bosschen` (Oud-Beijerland), gemaal `Binnenmaas` (Puttershoek, ook voor de Binnenbedijkte Maas) en gemaal `Kuipersveer`.
+- Op het `Spui` en het `Haringvliet`: onder andere `Binnenspui Goudswaard` en `De Eendragt`.
+- Op het `Hollandsch Diep`: onder andere gemaal `Cromstrijen` en het gemaal van de `Boezemloozende door Strijensas`.
+- Bij extreem hoge waterstanden op het Hollandsch Diep wordt een maalstop opgelegd.
+
+**Aanvoer:** water wordt op veel plaatsen onder vrij verval ingelaten uit de Oude Maas, het Spui, het Haringvliet en het Hollandsch Diep, alleen voor peilhandhaving.
+
+### Eiland van Dordrecht
+Het Eiland van Dordrecht is sterk verstedelijkt in het westen; in het oosten ligt de Biesbosch. De polders slaan uit op de `Dordtsche Kil` (onder andere `Loudon` en `Prinsenheuvel`), de `Oude Maas`, de `Beneden-Merwede` (onder andere `Stadspolders`) en de `Nieuwe Merwede` (onder andere `Staring`). Water wordt ingelaten uit dezelfde rivieren en via de spaarbekkens in de Biesbosch.
+
+### Goeree-Overflakkee
+Goeree-Overflakkee heeft één boezem, de `Zuiderdiepboezem` (circa 100 ha), waarop het westelijk deel van het eiland afwatert. Het oostelijk deel slaat rechtstreeks uit op het Haringvliet, de Grevelingen, het Krammer en het Volkerak.
+
+**Afvoer:**
+
+- Op de Zuiderdiepboezem slaan onder andere de gemalen `Oost-Kraaijer`, `Nieuw-Kraaijer`, `Stellendam` en `Zuiderdiep` uit. De boezem loost met een noodpomp op het `Haringvliet`.
+- Op de `Grevelingen`: onder andere `Kilhaven`, `De Drie Polders` en `Battenoord`.
+- Op het `Haringvliet`: onder andere gemaal `Koert` (Middelharnis) en `De Bommelse Polders`.
+- Op het `Krammer` en het `Volkerak`: onder andere `De Haas van Dorsser`, `De Eendracht`, `Galathee` en `Het Oudeland`.
+
+**Aanvoer:**
+
+- Water wordt ingelaten uit het Haringvliet en het Volkerak-Zoommeer; niet uit de zoute Grevelingen. Vanuit de Zuiderdiepboezem wordt water onder vrij verval naar de omliggende polders gevoerd.
+- Door het Kierbesluit (Haringvlietsluizen op een kier) wordt het westelijk Haringvliet brakker. De inlaat is daarom naar het oosten verplaatst, onder andere naar Middelharnis, en water wordt via het `Zoetwaterkanaal Noordrand Goeree-Overflakkee` verdeeld.
+- Doorspoeling tegen zoute kwel gebeurt van april tot het einde van de zomer.
+
+### Waterverdeling
+De verdeling van het water uit het Volkerak-Zoommeer is vastgelegd in het Waterakkoord Volkerak-Zoommeer van Rijkswaterstaat, Scheldestromen, Brabantse Delta en Hollandse Delta. De aanvoer naar het Brielse Meer via de Bernisse is van belang voor Hollandse Delta, Delfland en de industrie in Europoort.
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                          | code    |   node_id | functie  |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:----------------------------------------------|:--------|----------:|:---------|-----------------:|----------------:|
+| Gemaal Gorzeman (2 pompen)                    |         | 1344, 1544 | uitlaat |             0    |      2 × 14.5   |
+| Gemaal Trouw                                  | 11640GM |      1969 | doorlaat |             0    |           18.62 |
+| Gemaal Noordermeer                            |         |      2729 | doorlaat |             0    |            7.78 |
+| Gemaal Oudenhoorn                             |         |      2002 | uitlaat  |             0    |            1.71 |
+| Gemaal De Volharding (Putten)                 | 09865GM |      2514 | uitlaat  |             0    |            3.92 |
+| Gemaal Putten                                 |         |      2770 | uitlaat  |             0    |            3.92 |
+| Gemaal De Leeuw van Putten                    | 05764GM |      2584 | uitlaat  |             0    |            1.14 |
+| Gemaal Rozenburg                              | 11639GM |      1828 | uitlaat  |             0    |            0.65 |
+| Gemaal De Hooge Nesse                         | 11314GM |      1530 | uitlaat  |             0    |            6.51 |
+| Gemaal Oud- en Nieuw Reyerwaard               | 04738GM |      2518 | uitlaat  |             0    |            6.31 |
+| Gemaal Korperweg (Rotterdam-Zuid)             |         |      1852 | uitlaat  |             0    |            4.46 |
+| Gemaal Breeman                                | 05001GM |      1662 | uitlaat  |             0    |            1.48 |
+| Gemaal De Bosschen                            | 09224GM |      2180 | uitlaat  |             0    |            9.95 |
+| Gemaal Binnenmaas (polders)                   | 03433GM |      1325 | uitlaat  |             0    |            9.59 |
+| Gemaal Binnenmaas (Binnenbedijkte Maas)       | 30251GM |      2761 | uitlaat  |             0    |            5.02 |
+| Pompgemaal Binnenspui Goudswaard              | 30193GM |      2062 | uitlaat  |             0    |            7.86 |
+| Gemaal De Eendragt                            |         |      2768 | uitlaat  |             0    |            5.96 |
+| Gemaal Cromstrijen                            |         |      2778 | uitlaat  |             0    |            4.84 |
+| Gemaal Boezemloozende door Strijensas         | 03491GM |      2143 | uitlaat  |             0    |            3.82 |
+| Gemaal Stadspolders                           | 12811GM |      2146 | uitlaat  |             0    |            4.15 |
+| Gemaal Prinsenheuvel                          | 09296GM |       913 | uitlaat  |             0    |            1.91 |
+| Gemaal Staring                                | 12806GM |      2320 | uitlaat  |             0    |            1.45 |
+| Noodpomp Zuiderdiepboezem                     | 08436GM |      2226 | uitlaat  |             0    |           13.88 |
+| Gemaal De Haas van Dorsser                    | 10305GM |      2498 | uitlaat  |             0    |           16.25 |
+| Gemaal Kilhaven                               | 02872GM |      1742 | uitlaat  |             0    |            1.85 |
+| Gemaal Koert                                  | 12282GM |      2435 | uitlaat  |             0    |            1.66 |
+| Gemaal Battenoord                             | 01633GM |      2547 | uitlaat  |             0    |            1.66 |
+| Gemaal De Drie Polders                        | 10553GM |      1952 | uitlaat  |             0    |            1.66 |
+| Gemaal Galathee                               | 10165GM |      1761 | uitlaat  |             0    |            1.55 |
+| Inlaat Bernisse (uit het Spui)                |         |      2711 | inlaat   |             7.57 |            0    |
+| Inlaat Brielse Meer (Voorne West)             |         |      2709 | inlaat   |             3.37 |            0    |
+| Inlaat Haringvliet (Zuiderdiepboezem)         |         |       872 | inlaat   |             4.86 |            0    |
+| Inlaat Oude Maas (De Bosschen)                | 26515ST |      2158 | inlaat   |             4.65 |            0    |
+| Inlaat Oude Maas (Binnenbedijkte Maas)        |         |      1371 | inlaat   |             3.92 |            0    |
+| Inlaat Hollandsch Diep (Strijensas)           |         |      1265 | inlaat   |             2.76 |            0    |
+| Inlaat Noord (Zwijndrecht)                    |         |      2782 | inlaat   |             2.84 |            0    |
+| Inlaat Volkerak (Galathee)                    | 29965ST |       844 | inlaat   |             2.01 |            0    |
+| Inlaat Van Pallandt (Middelharnis)            |         |      2808 | inlaat   |             1.76 |            0    |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Hollandse Delta geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel B, hoofdstukken 11 tot en met 13)](https://nhi.nu/documents/233/Distributiemodel_deel_B_West_Nederland_2009.pdf)
+- [Documentatie Distributiemodel (Deel F, Brielse Dijkring)](https://nhi.nu/documents/237/Distributiemodel_deel_F_Brielse_Dijkring_2009.pdf)
