@@ -21,16 +21,16 @@ De boezem is een stelsel van vlieten, vaarten en kanalen, onder andere de `Vliet
 
 **Aanvoer:**
 
-- Het belangrijkste aanvoerpunt is het `Brielse Meer`: inlaatgemaal `Winsemius` pompt daar water op, dat via een leiding naar de boezem bij gemaal Westland gaat. Circa 90% van het ingelaten water komt hiervandaan, vanwege de goede kwaliteit.
-- Vanuit `Rijnland` kan water worden ingelaten bij inlaatgemaal `Mr. Dr. Th.F.J.A. Dolk` (Leidschendam). Een minimale aanvoer van 2 m³/s vanuit Rijnland is gegarandeerd.
+- Het belangrijkste aanvoerpunt is het `Brielse Meer` (beheer [Hollandse Delta](HollandseDelta.qmd)), dat via de Bernisse uit het Spui wordt gevoed. Inlaatgemaal `Winsemius` pompt daar water op, dat via een leiding (circa 4 m³/s) naar de boezem bij gemaal Westland gaat. Circa 90% van het ingelaten water komt hiervandaan, vanwege de goede kwaliteit.
+- Vanuit [Rijnland](Rijnland.qmd) kan water worden ingelaten bij inlaatgemaal `Mr. Dr. Th.F.J.A. Dolk` (Leidschendam). Volgens het waterakkoord uit 2010 stelt Rijnland onder normale omstandigheden 8 m³/s beschikbaar; in 2025 is een nieuw waterakkoord gesloten.
 - Bij hoge rivierafvoer, wanneer het chloridegehalte in de Nieuwe Maas laag is, kan ook water onder vrij verval worden ingelaten bij het Schiegemaal.
 - Bij extreme droogte ontvangt Delfland water uit de Klimaatbestendige Wateraanvoer (KWA) vanuit het Amsterdam-Rijnkanaal en de Lek, via Rijnland.
 - Het ingelaten water wordt vooral gebruikt voor peilbeheer, voor doorspoeling tegen verzilting (de glastuinbouw stelt hoge eisen aan het zoutgehalte) en om brak water bij de sluizen aan de Nieuwe Maas terug te malen.
 
-**Doorvoer naar Schieland:** via de `Bergsluis` kan water worden doorgevoerd naar Schieland en de Krimpenerwaard. In droge perioden is een minimale doorvoer van 1 m³/s afgesproken (KWA); in natte perioden alleen als Schieland daar ruimte voor heeft. Er gaat geen water van Schieland naar Delfland.
+**Doorvoer naar Schieland:** via de `Bergsluis` in Rotterdam kan water worden doorgevoerd naar de Rotte van [Schieland en de Krimpenerwaard](SchielandendeKrimpenerwaard.qmd). In droge perioden is een minimale doorvoer van 1 m³/s afgesproken (KWA); in natte perioden alleen als Schieland daar ruimte voor heeft. Bij de Bergsluis wordt een gemaal gebouwd dat water in beide richtingen kan verplaatsen (bouw waarschijnlijk vanaf 2027).
 
 ### Waterverdeling
-Bij dreigend watertekort kan Delfland een beroep doen op het waterakkoord Delfland-Rijnland, en kan Schieland en de Krimpenerwaard een beroep doen op het waterakkoord met Delfland. In een reguliere zomer is het aanbod uit het Brielse Meer ruim voldoende; de KWA wordt in het huidige klimaat circa eens per tien jaar ingezet.
+Bij dreigend watertekort kan Delfland een beroep doen op het waterakkoord Delfland-Rijnland, en kan Schieland en de Krimpenerwaard een beroep doen op het waterakkoord met Delfland. De aanvoer via de Bernisse en het Brielse Meer wordt sinds 2014 afgestemd in de Bernissecommissie van Hollandse Delta, Delfland en het Havenbedrijf Rotterdam. In een reguliere zomer is het aanbod uit het Brielse Meer ruim voldoende; de KWA wordt in het huidige klimaat circa eens per tien jaar ingezet.
 
 ## Capaciteiten
 Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
@@ -55,3 +55,5 @@ Bovenstaand model is afgeleid van de door Delfland geleverde gegevens, op de man
 - [Documentatie Distributiemodel (Deel E, hoofdstuk 38)](https://nhi.nu/documents/236/Distributiemodel_deel_E_Delfland_en_Dommel_2009.pdf)
 - [Visie toekomstbestendig beheer boezemsysteem (Delfland)](https://www.hhdelfland.nl/publish/library/50/visie_toekomstbestendig_beheer_boezemsysteem.pdf)
 - [Toekomstbestendige zoetwatervoorziening Delfland 2050](https://delfland.bestuurlijkeinformatie.nl/Document/View/01043b18-3f84-4e71-a9be-2329c4322d13)
+- [Nieuw waterakkoord tussen Delfland en Rijnland (2025)](https://iplo.nl/thema/water/nieuws-water/2025/nieuw-waterakkoord-tussen-delfland-rijnland/)
+- [Zoetwatersysteem Brielse Meer en Bernisse (Hollandse Delta)](https://www.wshd.nl/zoetwater-systeem)

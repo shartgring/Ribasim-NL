@@ -35,3 +35,14 @@ Each link opens the part of the [model viewer](../viewer.qmd) with the model of 
 | Schieland en de Krimpenerwaard | Level controlled | [Beschrijving](SchielandendeKrimpenerwaard.qmd) | [39](../viewer.qmd#authority=39) |
 | Wetterskip Fryslân | Level controlled | [Beschrijving](WetterskipFryslan.qmd) | [2](../viewer.qmd#authority=2) |
 | Zuiderzeeland | Level controlled | [Beschrijving](Zuiderzeeland.qmd) | [37](../viewer.qmd#authority=37) |
+
+## How the level controlled systems are connected
+The level controlled authorities share a few supply routes, so a change in one model can show up in its neighbours:
+
+- **IJsselmeer and Markermeer.** Wetterskip Fryslân, Hollands Noorderkwartier and Zuiderzeeland take their water from the IJsselmeer and the Markermeer. Their claims are set out in the bestuursovereenkomst Waterverdeling regio IJsselmeergebied. Fryslân also passes IJsselmeer water on to Groningen at Gaarkeuken (Noorderzijlvest model) and to the Noordoostpolder at Kuinre.
+- **West of the Netherlands.** Rijnland takes in water from the Hollandsche IJssel at Gouda and passes part of it to Delfland at Dolk. Delfland takes most of its water from the Brielse Meer of Hollandse Delta, which is fed from the Spui through the Bernisse, and passes water on to Schieland at the Bergsluis. In extreme drought the Klimaatbestendige Wateraanvoer (KWA) brings water from the Amsterdam-Rijnkanaal and the Lek through Stichtse Rijnlanden to Bodegraven.
+- **Volkerak-Zoommeer.** Hollandse Delta, Scheldestromen and Brabantse Delta share the fresh water of the Volkerak-Zoommeer under the Waterakkoord Volkerak-Zoommeer.
+
+Salt sets the limits nearly everywhere. Inlets on the Hollandsche IJssel, the Nieuwe Maas, the Spui and the Haringvliet close when the chloride content is too high. Several authorities also flush their polders to counter saline seepage.
+
+The descriptions draw on the Distributiemodel documentation of 2009, which describes the situation around 2008, updated with more recent sources where those were found.

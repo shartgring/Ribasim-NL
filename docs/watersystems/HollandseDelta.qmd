@@ -4,7 +4,7 @@
 - [Bekijk het model in de modelviewer](/viewer.qmd#authority=40)
 
 ## Systeembeschrijving
-Het beheersgebied van Hollandse Delta bestaat uit de Zuid-Hollandse eilanden: `IJsselmonde`, `Voorne-Putten` met Rozenburg, de `Hoeksche Waard`, het `Eiland van Dordrecht` en `Goeree-Overflakkee`. Elk eiland is omringd door rijkswateren, zoals de Nieuwe Maas, de Oude Maas, het Spui, het Haringvliet, het Hollandsch Diep, de Dordtsche Kil, de Merwedes, het Volkerak en de Grevelingen. Er is geen boezem die het hele gebied verbindt. De meeste polders slaan met een eigen gemaal rechtstreeks uit op het omliggende rijkswater, en laten daar onder vrij verval of met hevels ook water uit in.
+Het beheersgebied van Hollandse Delta bestaat uit de Zuid-Hollandse eilanden: `IJsselmonde`, `Voorne-Putten` met Rozenburg, de `Hoeksche Waard`, het `Eiland van Dordrecht` en `Goeree-Overflakkee`. Elk eiland is omringd door rijkswateren, zoals de Nieuwe Maas, de Oude Maas, het Spui, het Haringvliet, het Hollandsch Diep, de Dordtsche Kil, de Merwedes, het Volkerak en het Grevelingenmeer. Er is geen boezem die het hele gebied verbindt. De meeste polders slaan met een eigen gemaal rechtstreeks uit op het omliggende rijkswater, en laten daar onder vrij verval of met hevels ook water uit in.
 
 Wateraanvoer is vooral nodig voor peilhandhaving en voor doorspoeling tegen verzilting. Het knelpunt is het chloridegehalte: bij een zouttong op de rivieren of een te zout Haringvliet wordt het inlaten beperkt.
 
@@ -25,7 +25,8 @@ Voorne-Putten heeft twee centrale wateren: het `Kanaal door Voorne` (afvoer) en 
 
 - Via de `Bernisse inlaatsluis` wordt water ingelaten uit het Spui. De Bernisse (peil circa NAP 0,00 m) voert dit water naar het Brielse Meer, en voedt onderweg Voorne Oost en Putten via een groot aantal kleine inlaten.
 - Vanuit het Brielse Meer wordt water ingelaten naar Groot en Klein Voorne West (onder andere bij Molenhaven en Zwartewaal).
-- Het Brielse Meer levert ook water aan Delfland (via inlaatgemaal Winsemius, zie [Delfland](Delfland.qmd)) en aan de industrie in Europoort. Overtollig water uit het Brielse Meer wordt gespuid op het Hartelkanaal.
+- Het Brielse Meer is de zoetwaterbuffer van de regio. Het levert ook water aan Delfland (via inlaatgemaal Winsemius en een leiding van circa 4 m³/s, zie [Delfland](Delfland.qmd)) en aan ruim veertig bedrijven in de Rotterdamse haven. Overtollig water uit het Brielse Meer wordt gespuid op het Hartelkanaal.
+- Bij lage rivierafvoer of stormopzet wordt het Spui zouter. Dan wordt de inlaat gestopt, of wordt juist extra ingelaten zodra de kwaliteit kort goed is. Daarvoor is ook een tweede inlaat bij Spijkenisse gebouwd.
 - Doorspoeling is belangrijk: 70 à 80% van het ingelaten water wordt gebruikt om de polders door te spoelen tegen chloride, fosfaat en nitraat.
 
 ### IJsselmonde
@@ -51,23 +52,23 @@ De polders van de Hoeksche Waard wateren grotendeels rechtstreeks af op de omlig
 Het Eiland van Dordrecht is sterk verstedelijkt in het westen; in het oosten ligt de Biesbosch. De polders slaan uit op de `Dordtsche Kil` (onder andere `Loudon` en `Prinsenheuvel`), de `Oude Maas`, de `Beneden-Merwede` (onder andere `Stadspolders`) en de `Nieuwe Merwede` (onder andere `Staring`). Water wordt ingelaten uit dezelfde rivieren en via de spaarbekkens in de Biesbosch.
 
 ### Goeree-Overflakkee
-Goeree-Overflakkee heeft één boezem, de `Zuiderdiepboezem` (circa 100 ha), waarop het westelijk deel van het eiland afwatert. Het oostelijk deel slaat rechtstreeks uit op het Haringvliet, de Grevelingen, het Krammer en het Volkerak.
+Goeree-Overflakkee heeft één boezem, de `Zuiderdiepboezem` (circa 100 ha), waarop het westelijk deel van het eiland afwatert. Het oostelijk deel slaat rechtstreeks uit op het Haringvliet, het Grevelingenmeer, het Krammer en het Volkerak.
 
 **Afvoer:**
 
 - Op de Zuiderdiepboezem slaan onder andere de gemalen `Oost-Kraaijer`, `Nieuw-Kraaijer`, `Stellendam` en `Zuiderdiep` uit. De boezem loost met een noodpomp op het `Haringvliet`.
-- Op de `Grevelingen`: onder andere `Kilhaven`, `De Drie Polders` en `Battenoord`.
+- Op het `Grevelingenmeer`: onder andere `Kilhaven`, `De Drie Polders` en `Battenoord`.
 - Op het `Haringvliet`: onder andere gemaal `Koert` (Middelharnis) en `De Bommelse Polders`.
 - Op het `Krammer` en het `Volkerak`: onder andere `De Haas van Dorsser`, `De Eendracht`, `Galathee` en `Het Oudeland`.
 
 **Aanvoer:**
 
-- Water wordt ingelaten uit het Haringvliet en het Volkerak-Zoommeer; niet uit de zoute Grevelingen. Vanuit de Zuiderdiepboezem wordt water onder vrij verval naar de omliggende polders gevoerd.
+- Water wordt ingelaten uit het Haringvliet en het Volkerak-Zoommeer; niet uit het zoute Grevelingenmeer. Vanuit de Zuiderdiepboezem wordt water onder vrij verval naar de omliggende polders gevoerd.
 - Door het Kierbesluit (Haringvlietsluizen op een kier) wordt het westelijk Haringvliet brakker. De inlaat is daarom naar het oosten verplaatst, onder andere naar Middelharnis, en water wordt via het `Zoetwaterkanaal Noordrand Goeree-Overflakkee` verdeeld.
 - Doorspoeling tegen zoute kwel gebeurt van april tot het einde van de zomer.
 
 ### Waterverdeling
-De verdeling van het water uit het Volkerak-Zoommeer is vastgelegd in het Waterakkoord Volkerak-Zoommeer van Rijkswaterstaat, Scheldestromen, Brabantse Delta en Hollandse Delta. De aanvoer naar het Brielse Meer via de Bernisse is van belang voor Hollandse Delta, Delfland en de industrie in Europoort.
+De verdeling van het water uit het Volkerak-Zoommeer is vastgelegd in het Waterakkoord Volkerak-Zoommeer van Rijkswaterstaat, Hollandse Delta, Brabantse Delta en [Scheldestromen](Scheldestromen.qmd) (vernieuwd in 2026). De aanvoer naar het Brielse Meer via de Bernisse wordt sinds 2014 afgestemd in de Bernissecommissie van Hollandse Delta, [Delfland](Delfland.qmd) en het Havenbedrijf Rotterdam.
 
 ## Capaciteiten
 Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
@@ -118,3 +119,5 @@ Bovenstaand model is afgeleid van de door Hollandse Delta geleverde gegevens, op
 
 - [Documentatie Distributiemodel (Deel B, hoofdstukken 11 tot en met 13)](https://nhi.nu/documents/233/Distributiemodel_deel_B_West_Nederland_2009.pdf)
 - [Documentatie Distributiemodel (Deel F, Brielse Dijkring)](https://nhi.nu/documents/237/Distributiemodel_deel_F_Brielse_Dijkring_2009.pdf)
+- [Zoetwatersysteem Brielse Meer en Bernisse (Hollandse Delta)](https://www.wshd.nl/zoetwater-systeem)
+- [Nieuw Waterakkoord Volkerak-Zoommeer (Rijkswaterstaat, 2026)](https://www.rijkswaterstaat.nl/nieuws/archief/2026/05/nieuw-waterakkoord-volkerak-zoommeer)

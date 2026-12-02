@@ -30,14 +30,15 @@ De boezem is een stelsel van meren, vaarten en kanalen met een oppervlak van cir
 
 **Uitwisseling met de buren:**
 
-- De boezem van Woerden (Stichtse Rijnlanden) watert bij `Bodegraven` af op Rijnlands boezem.
-- Vanuit Rijnlands boezem wordt water aangevoerd naar de Delflandse boezem met inlaatgemaal `Dolk` bij Leidschendam (zie [Delfland](Delfland.qmd)). In extreme situaties kan Delfland in overleg ook water lozen op Rijnlands boezem.
+- De boezem van Woerden ([Stichtse Rijnlanden](StichtseRijnlanden.qmd)) watert bij `Bodegraven` af op Rijnlands boezem, via een schutsluis en een spuikoker. Deze kunstwerken zijn opgenomen in het model van de Stichtse Rijnlanden. Bij Bodegraven komt ook het water van de KWA binnen.
+- Amstel, Gooi en Vecht onttrekt water aan de boezem via het `Aarkanaal`. Gemaal Halfweg slaat uit op het Noordzeekanaal bij Amsterdam-West.
+- Vanuit Rijnlands boezem wordt water aangevoerd naar de Delflandse boezem met inlaatgemaal `Dolk` bij Leidschendam (zie [Delfland](Delfland.qmd)); volgens het waterakkoord uit 2010 onder normale omstandigheden 8 m³/s. In extreme situaties kan Delfland in overleg ook water lozen op Rijnlands boezem.
 
 ### Haarlemmermeerpolder
 De Haarlemmermeerpolder is de grootste polder van Rijnland en is in peilvakken verdeeld, met peilen rond NAP -6 m. Binnen de polder brengen vakgemalen het water naar de hoofdvaarten. De polder wordt uitgeslagen op de Ringvaart (Rijnlands boezem) met de gemalen `De Lynden`, `De Leeghwater` en `Koning Willem I`. Het uitgeslagen water is relatief zout door kwel, en wordt daarom zoveel mogelijk in het noordelijk deel van de boezem gehouden.
 
 ### Waterverdeling
-Bij dreigend watertekort zijn de afspraken vastgelegd in het waterakkoord Delfland-Rijnland en in de afspraken over de KWA met Rijkswaterstaat, de Stichtse Rijnlanden, Delfland en Schieland en de Krimpenerwaard.
+Bij dreigend watertekort zijn de afspraken vastgelegd in het waterakkoord Delfland-Rijnland (in 2025 vernieuwd) en in de afspraken over de KWA met Rijkswaterstaat, de Stichtse Rijnlanden, Delfland en Schieland en de Krimpenerwaard.
 
 ## Capaciteiten
 Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
@@ -58,4 +59,5 @@ Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h
 Bovenstaand model is afgeleid van de door Rijnland geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
 
 - [Documentatie Distributiemodel (Deel B, hoofdstuk 5)](https://nhi.nu/documents/233/Distributiemodel_deel_B_West_Nederland_2009.pdf)
+- [Nieuw waterakkoord tussen Delfland en Rijnland (2025)](https://iplo.nl/thema/water/nieuws-water/2025/nieuw-waterakkoord-tussen-delfland-rijnland/)
 - [Praktijk Slim Malen, Hoogheemraadschap van Rijnland (STOWA, 2023)](https://www.stowa.nl/sites/default/files/assets/AGENDA/Agenda%202023/20231031%20slim%20malen/Presentatie%204%20-%20Praktijk%20Slim%20Malen%20-%20Rene%CC%81%20van%20der%20Zwam%20-%20Hoogheemraadschap%20Rijnland.pdf)

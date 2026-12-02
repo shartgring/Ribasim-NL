@@ -32,7 +32,7 @@ De Noordoostpolder (circa 48.000 ha) bestaat uit drie afdelingen en het onderbem
 **Aanvoer:**
 
 - Langs de noord-, oost- en zuidoostrand van de polder liggen zandgronden die afhankelijk zijn van wateraanvoer voor beregening en infiltratie. Het ingelaten water wordt ook gebruikt om sloten en vaarten door te spoelen.
-- Water wordt ingelaten vanuit het `IJsselmeer` (onder andere bij Lemmer, Urk en Ramspol), vanuit het `Kadoelermeer` en `Zwarte Meer` (onder andere Blokzijl, Repelweg) en vanuit de Friese boezem en Drents Overijsselse Delta (Kuinre). Daarnaast zijn er enkele kleine hevels.
+- Water wordt ingelaten vanuit het `IJsselmeer` (onder andere bij Lemmer, Urk en Ramspol), vanuit het `Kadoelermeer` en `Zwarte Meer` (onder andere Blokzijl, Repelweg) en vanuit de Friese boezem ([Wetterskip Fryslân](WetterskipFryslan.qmd)) en [Drents Overijsselse Delta](DrentsOverijsselseDelta.qmd) (Kuinre). Daarnaast zijn er enkele kleine hevels.
 - Bij nachtvorst wordt in de fruitteeltgebieden water ingelaten en worden stuwen opgezet.
 
 ### Oostelijk en Zuidelijk Flevoland

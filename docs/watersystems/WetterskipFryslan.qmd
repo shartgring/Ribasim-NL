@@ -30,8 +30,8 @@ Het gebied dat op de boezem afwatert bestaat uit:
 
 - Water wordt ingelaten uit het `IJsselmeer` bij de `Teroelsterkolk` (bij het Woudagemaal, Lemmer), bij `Tacozijl` en bij de `Johan Frisosluis` (bij het Hooglandgemaal, Stavoren). Daarnaast wordt een kleine hoeveelheid ingelaten via de `sluis bij Makkum` en bij `Hindeloopen`, onder andere tegen verzilting en bruinrot.
 - In het model gaan de inlaten open zodra het boezempeil onder streefpeil zakt, en is hun capaciteit volledig beschikbaar vanaf circa 3 tot 13 cm onder streefpeil.
-- Via de Friese boezem wordt IJsselmeerwater doorgevoerd naar Groningen bij `Gaarkeuken` (maximaal circa 24 m³/s) en naar de Noordoostpolder bij `Kuinre`. De doorvoer naar Groningen is vastgelegd in het Waterakkoord Noord. Gaarkeuken is opgenomen in het model van [Noorderzijlvest](Noorderzijlvest.qmd).
-- Vanuit Drents Overijsselse Delta wordt water ingelaten in de bovenste stuwpanden in het zuidoosten.
+- Via de Friese boezem wordt IJsselmeerwater doorgevoerd naar Groningen bij `Gaarkeuken` (maximaal circa 24 m³/s) en naar de Noordoostpolder bij `Kuinre` (zie [Zuiderzeeland](Zuiderzeeland.qmd)). De doorvoer naar Groningen is vastgelegd in het Waterakkoord Noord. Gaarkeuken is opgenomen in het model van [Noorderzijlvest](Noorderzijlvest.qmd).
+- Vanuit [Drents Overijsselse Delta](DrentsOverijsselseDelta.qmd) wordt water ingelaten in de bovenste stuwpanden in het zuidoosten. Deze uitwisseling is grotendeels opgenomen in het model van Drents Overijsselse Delta.
 - Bij harde noordoostenwind of op aanwijzing van Rijkswaterstaat kan de inlaat uit het IJsselmeer worden beperkt; dan wordt ook de doorvoer naar Groningen beperkt.
 
 ### Het Bildt en Roptazijl

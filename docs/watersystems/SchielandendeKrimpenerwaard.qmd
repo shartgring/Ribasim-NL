@@ -53,7 +53,7 @@ De Krimpenerwaard bestaat uit polders zonder boezem, met peilen tussen circa NAP
 - In droge perioden wordt de Hollandsche IJssel gemeden, vanwege de zouttong. Met water uit de Lek dat door de Krimpenerwaard naar de Hollandsche IJssel wordt gevoerd, kan de zouttong worden teruggedrongen. Met de buurwaterschappen wordt gewerkt aan de `Robuuste Doorvoerroute Krimpenerwaard`.
 
 ### Waterverdeling
-De Rotte kan in droge perioden water ontvangen vanuit Delfland via de Bergsluis; er is een minimale doorvoer van 1 m³/s afgesproken (KWA). Daarnaast is HHSK betrokken bij de afspraken over de wateraanvoer in West-Nederland via de Hollandsche IJssel en de Lek.
+De Rotte kan in droge perioden water ontvangen vanuit [Delfland](Delfland.qmd) via de Bergsluis; er is een minimale doorvoer van 1 m³/s afgesproken (KWA). Dat water komt uiteindelijk uit het Brielse Meer, uit Rijnland via gemaal Dolk of, bij extreme droogte, via de KWA. Daarnaast is HHSK betrokken bij de afspraken over de wateraanvoer in West-Nederland via de Hollandsche IJssel en de Lek.
 
 ## Capaciteiten
 Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.

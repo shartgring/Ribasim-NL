@@ -50,7 +50,7 @@ Zeeuws-Vlaanderen (circa 80.000 ha) bestaat uit twaalf afwateringsgebieden met e
 - Bij dreigende droogte wordt water vastgehouden. Het dekzandgebied in het oosten is droogtegevoelig.
 
 ### Waterverdeling
-De verdeling van het water uit het Volkerak-Zoommeer is vastgelegd in het Waterakkoord Volkerak-Zoommeer van Rijkswaterstaat, Scheldestromen, Brabantse Delta en Hollandse Delta (vernieuwd in 2026).
+De verdeling van het water uit het Volkerak-Zoommeer is vastgelegd in het Waterakkoord Volkerak-Zoommeer van Rijkswaterstaat, Scheldestromen, [Brabantse Delta](BrabantseDelta.qmd) en [Hollandse Delta](HollandseDelta.qmd) (vernieuwd in 2026). In het model komt het water uit West-Brabant dat bij Bath wordt geloosd binnen via een kunstwerk in het model van Brabantse Delta.
 
 ## Capaciteiten
 Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
@@ -99,4 +99,5 @@ Bovenstaand model is afgeleid van de door Scheldestromen geleverde gegevens, op 
 
 - [Documentatie Distributiemodel (Deel D, hoofdstuk 36)](https://nhi.nu/documents/235/Distributiemodel_deel_D_Zuid_Nederland_2009.pdf)
 - [Waterschapsbeheerprogramma 2022-2027 "Werk met impact"](https://scheldestromen.nl/sites/default/files/scheldestromen.nl/4_d_%20Waterschapsbeheerprogramma%202022-2027.pdf)
+- [Nieuw Waterakkoord Volkerak-Zoommeer (Rijkswaterstaat, 2026)](https://www.rijkswaterstaat.nl/nieuws/archief/2026/05/nieuw-waterakkoord-volkerak-zoommeer)
 - [Samenwerkingsovereenkomst Water tussen Wal en Schelde (2025)](https://www.zwdelta.nl/nieuws/samenwerkingsovereenkomst-water-tussen-wal-en-schelde-getekend/)
