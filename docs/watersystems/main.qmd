@@ -31,7 +31,7 @@ Each link opens the part of the [model viewer](../viewer.qmd) with the model of 
 | Hollandse Delta | Level controlled | | [40](../viewer.qmd#authority=40) |
 | Rijnland | Level controlled | | [13](../viewer.qmd#authority=13) |
 | Rivierenland | Level controlled | | [9](../viewer.qmd#authority=9) |
-| Scheldestromen | Level controlled | | [42](../viewer.qmd#authority=42) |
+| Scheldestromen | Level controlled | [Beschrijving](Scheldestromen.qmd) | [42](../viewer.qmd#authority=42) |
 | Schieland en de Krimpenerwaard | Level controlled | | [39](../viewer.qmd#authority=39) |
 | Wetterskip Fryslân | Level controlled | [Beschrijving](WetterskipFryslan.qmd) | [2](../viewer.qmd#authority=2) |
 | Zuiderzeeland | Level controlled | [Beschrijving](Zuiderzeeland.qmd) | [37](../viewer.qmd#authority=37) |

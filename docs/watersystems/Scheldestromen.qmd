@@ -1,0 +1,102 @@
+# Scheldestromen
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=42)
+
+## Systeembeschrijving
+Het beheersgebied van Scheldestromen bestaat uit de Zeeuwse eilanden en Zeeuws-Vlaanderen. Het zijn vrijwel allemaal polders die met gemalen, en bij laag buitenwater met uitwateringssluizen, afwateren op de omliggende rijkswateren: de `Westerschelde`, de `Oosterschelde`, het `Veerse Meer`, het `Grevelingenmeer` en het `Schelde-Rijnkanaal` / `Zoommeer`. Er is geen boezem die de polders verbindt: elk afwateringsgebied heeft zijn eigen uitlaat naar buiten.
+
+Zoet water is schaars. De Oosterschelde, de Westerschelde en het Grevelingenmeer zijn zout, en het Veerse Meer is brak. Wateraanvoer is alleen mogelijk vanuit het zoete `Volkerak-Zoommeer` (op Tholen, Sint Philipsland en bij Rilland) en vanuit België (in Zeeuws-Vlaanderen). In de rest van het gebied is geen wateraanvoer, en wordt in droge perioden water vastgehouden.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins en de gemalen, inlaten en sluizen zijn Pumps en Outlets die op het streefpeil sturen. De ontwerpcapaciteit van de gemalen is 10 tot 14 mm/dag.
+
+### Schouwen-Duiveland
+**Afvoer:** circa 70% van de afvoer gaat naar de `Oosterschelde`, via onder andere de gemalen `Prommelsluis`, `Duiveland` (Ouwerkerk en Oosterland), `'t Sas`, `De Valle` en `Zuidhoek`, en circa 30% naar het `Grevelingenmeer` via de gemalen `Den Osse` en `Dreischor`.
+
+**Aanvoer:** er is geen wateraanvoer.
+
+### Tholen en Sint Philipsland
+**Afvoer:** Oost-Tholen loost op de `Eendracht` (Schelde-Rijnkanaal) met gemaal `De Eendracht`; West-Tholen loost op de `Oosterschelde` met de gemalen `De Noord` en `Loohoek` en incidenteel via de spuisluis Stavenisse. De verhouding Eendracht : Oosterschelde is ongeveer 10 : 1. Sint Philipsland loost op de Oosterschelde met gemaal `De Luyster`.
+
+**Aanvoer:** water wordt ingelaten vanuit de Eendracht bij onder andere `Van Haaften`, `Drie Grote Polders`, `Oud Kijkuit` en `Deurloo`, en op Sint Philipsland vanuit het Volkerak bij `Campweg`. Het ingelaten water is vooral voor peilhandhaving van de hoofdwatergangen.
+
+### Walcheren
+**Afvoer:** Walcheren loost op het `Veerse Meer` (onder andere de gemalen `Oostwatering` en `Kleverskerke`), op de `Westerschelde` (gemaal `Zuidwatering`) en op het `Kanaal door Walcheren`. In het model slaan de gemalen `Boreel` en `Poppekinderen` uit op het Kanaal door Walcheren, dat via de sluizen bij Vlissingen en Veere loost.
+
+**Aanvoer:** er is geen wateraanvoer. Zoet water is alleen beschikbaar als regenwaterlens in de duinen en kreekruggen.
+
+### Noord- en Zuid-Beveland
+**Afvoer:**
+
+- Noord-Beveland loost op het `Veerse Meer` en de `Oosterschelde` (onder andere de gemalen `Willem`, `Adriaan` en `Jacoba`).
+- Zuid-Beveland loost op het `Veerse Meer` (gemaal `Wilhelmina`, `Oosterland`, `De Piet`), op de `Oosterschelde` (gemaal `P.J.J. Dekker`), op het Kanaal door Zuid-Beveland (gemaal `De Moer`) en op de `Westerschelde` (onder andere gemaal `Maelstede`, `Hellewoud`, `Borssele`, `Glerum`, `Waarde`, `Groenewege`).
+- Via de spuisluis bij `Bath` wordt ook water uit circa 10.000 ha van West-Brabant (Brabantse Delta), dat met een sifon onder het Schelde-Rijnkanaal door wordt geleid, op de Westerschelde geloosd.
+
+**Aanvoer:** alleen bij Rilland (Reigersbergsche polder) wordt water ingelaten vanuit het `Zoommeer`. In 2025 is de samenwerkingsovereenkomst "Water tussen Wal en Schelde" getekend om meer zoet water vanaf de Brabantse Wal naar Zuid-Beveland te brengen.
+
+### Zeeuws-Vlaanderen
+Zeeuws-Vlaanderen (circa 80.000 ha) bestaat uit twaalf afwateringsgebieden met elk een eigen uitlaat, en de onderbemalingen Zoutepolder en Lovenpolder. Het `Kanaal van Gent naar Terneuzen` loopt dwars door het gebied, maar wordt door het waterschap niet gebruikt voor aan- of afvoer.
+
+**Afvoer:**
+
+- Vrijwel al het water gaat naar de `Westerschelde`. Bij eb wordt zoveel mogelijk onder vrij verval geloosd via de uitwateringssluizen, bij vloed via de gemalen.
+- De belangrijkste gemalen zijn, van west naar oost, `Cadzand`, `Nieuwe Sluis`, `Nummer Eén`, `Nol Zeven`, `Braakman`, `Westelijke Rijkswaterleiding`, `Othene`, `Campen` en `Paal`.
+- Enkele kleine polders (St. Albertpolder, Poelpolder, Prosperpolder) lozen op België.
+
+**Aanvoer:**
+
+- Water wordt alleen ingelaten vanuit België, onder andere voor de gebieden Braakman, Westelijke Rijkswaterleiding en Othene, via duikers en gemalen (onder andere `gemaal Isabellahaven`).
+- Volgens het grensverdrag moet Nederland het water dat uit België komt doorlaten en op de Westerschelde lozen. België heeft in droge perioden geen plicht om water te leveren.
+- Bij dreigende droogte wordt water vastgehouden. Het dekzandgebied in het oosten is droogtegevoelig.
+
+### Waterverdeling
+De verdeling van het water uit het Volkerak-Zoommeer is vastgelegd in het Waterakkoord Volkerak-Zoommeer van Rijkswaterstaat, Scheldestromen, Brabantse Delta en Hollandse Delta (vernieuwd in 2026).
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                  | code |   node_id | functie |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:--------------------------------------|:-----|----------:|:--------|-----------------:|----------------:|
+| Gemaal Boreel                         |      |       328 | uitlaat |             0    |           12.78 |
+| Gemaal Braakman                       |      |       349 | uitlaat |             0    |           20    |
+| Gemaal Cadzand                        |      |       315 | uitlaat |             0    |           16.67 |
+| Gemaal Campen                         |      |       394 | uitlaat |             0    |           10.4  |
+| Gemaal De Eendracht                   |      |       426 | uitlaat |             0    |            6.33 |
+| Gemaal De Luyster                     |      |       432 | uitlaat |             0    |            3.26 |
+| Gemaal De Noord, Sint-Maartensdijk    |      |       632 | uitlaat |             0    |            2.8  |
+| Gemaal De Noord, Stavenisse           |      |       631 | uitlaat |             0    |            5.75 |
+| Gemaal De Valle                       |      |       365 | uitlaat |             0    |            3.67 |
+| Gemaal Den Osse                       |      |       214 | uitlaat |             0    |            7.08 |
+| Gemaal Dreischor                      |      |       350 | uitlaat |             0    |            2.67 |
+| Gemaal Duiveland, Oosterland          |      |       437 | uitlaat |             0    |            3.92 |
+| Gemaal Duiveland, Ouwerkerk           |      |       436 | uitlaat |             0    |            3.92 |
+| Gemaal Hellewoud                      |      |       406 | uitlaat |             0    |            6.67 |
+| Gemaal Loohoek                        |      |       435 | uitlaat |             0    |            3.17 |
+| Gemaal Maelstede                      |      |       404 | uitlaat |             0    |           10.42 |
+| Gemaal Nieuwe Sluis                   |      |       390 | uitlaat |             0    |            7.5  |
+| Gemaal Nol Zeven                      |      |       352 | uitlaat |             0    |            6.67 |
+| Gemaal Nummer Een                     |      |       389 | uitlaat |             0    |            5    |
+| Gemaal Oostwatering                   |      |       416 | uitlaat |             0    |            3.67 |
+| Gemaal Othene                         |      |       351 | uitlaat |             0    |           15.2  |
+| Gemaal P.J.J. Dekker                  |      |       424 | uitlaat |             0    |            7.17 |
+| Gemaal Paal                           |      |       638 | uitlaat |             0    |           11.67 |
+| Gemaal Poppekinderen                  |      |       630 | uitlaat |             0    |            6    |
+| Gemaal Prommelsluis                   |      |       440 | uitlaat |             0    |            9.72 |
+| Gemaal Westelijke Rijkswaterleiding   |      |       243 | uitlaat |             0    |            4.8  |
+| Gemaal Willem                         |      |       369 | uitlaat |             0    |            5    |
+| Gemaal Zuidwatering                   |      |       628 | uitlaat |             0    |            5.83 |
+| Spuisluis Bath                        |      |       397 | uitlaat |             0    |           20.8  |
+| Uitwateringssluis Paal                |      |       395 | uitlaat |             0    |           15.9  |
+| Inlaat Campweg                        |      |       357 | inlaat  |             0.3  |            0    |
+| Inlaat Deurloo                        |      |       425 | inlaat  |             0.08 |            0    |
+| Inlaat Drie Grote Polders             |      |       429 | inlaat  |             0.35 |            0    |
+| Inlaat Oud Kijkuit                    |      |       427 | inlaat  |             0.24 |            0    |
+| Inlaat Van Haaften                    |      |       431 | inlaat  |             0.67 |            0    |
+| Gemaal Rilland                        |      |       636 | inlaat  |             0.45 |            0    |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Scheldestromen geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel D, hoofdstuk 36)](https://nhi.nu/documents/235/Distributiemodel_deel_D_Zuid_Nederland_2009.pdf)
+- [Waterschapsbeheerprogramma 2022-2027 "Werk met impact"](https://scheldestromen.nl/sites/default/files/scheldestromen.nl/4_d_%20Waterschapsbeheerprogramma%202022-2027.pdf)
+- [Samenwerkingsovereenkomst Water tussen Wal en Schelde (2025)](https://www.zwdelta.nl/nieuws/samenwerkingsovereenkomst-water-tussen-wal-en-schelde-getekend/)
