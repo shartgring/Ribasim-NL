@@ -5,7 +5,7 @@ title: "Water systems"
 The nationwide model is made of the models of 22 authorities.
 The pages below are concise descriptions of the regional Ribasim models, in Dutch: how the water system works, with its main structures and capacities.
 [Model derivation](../workflow/index.qmd) says how it is schematized.
-Most level controlled water authorities have no description yet.
+Amstel, Gooi en Vecht and Rivierenland have no description yet.
 
 Each link opens the part of the [model viewer](../viewer.qmd) with the model of that authority.
 
