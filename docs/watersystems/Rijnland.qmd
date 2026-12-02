@@ -1,0 +1,61 @@
+# Rijnland
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=13)
+
+## Systeembeschrijving
+Het beheersgebied van Rijnland (circa 114.000 ha) ligt tussen Gouda, Katwijk, Haarlem en Schiphol. Circa 80% bestaat uit polders, waaronder de `Haarlemmermeerpolder`, en circa 20% uit boezemland. Vrijwel het hele gebied watert af op één boezem: `Rijnlands boezem`. Circa 170 polders slaan met gemalen uit op de boezem; het boezemland watert er vrij op af.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins en de gemalen, inlaten en sluizen zijn Pumps en Outlets die op het streefpeil sturen.
+
+### Rijnlands boezem
+De boezem is een stelsel van meren, vaarten en kanalen met een oppervlak van circa 4.500 ha, met onder andere de `Oude Rijn`, de `Gouwe`, de `Ringvaart van de Haarlemmermeerpolder`, de `Kagerplassen`, het `Spaarne` en het `Braassemermeer`. Het streefpeil is circa NAP -0,61 m. Er wordt gestuurd op een gewogen gemiddeld peil van de boezem, in de zomer binnen 5 cm en in de winter binnen 2,5 cm van het streefpeil. In het model is het boezempeil NAP -0,61 m in de zomer en NAP -0,64 m in de winter.
+
+**Afvoer:**
+
+- Vier boezemgemalen voeren het water af, samen circa 199 m³/s:
+  - gemaal `Katwijk` naar de `Noordzee` (94 m³/s); de spuisluis wordt nauwelijks gebruikt;
+  - gemaal `Spaarndam` naar het `Noordzeekanaal` (32 m³/s);
+  - gemaal `Halfweg` naar het `Noordzeekanaal` (33 m³/s);
+  - gemaal `Gouda` naar de `Hollandsche IJssel` (40 m³/s).
+- In het model slaan de boezemgemalen in stappen aan wanneer het boezempeil boven circa NAP -0,60 m stijgt; Katwijk heeft zes stappen tussen NAP -0,595 m en NAP -0,56 m.
+- Bij hoge waterstanden op het Noordzeekanaal wordt gevraagd de bemaling bij Spaarndam en Halfweg te stoppen (vanaf NAP -0,30 m), en bij NAP 0,00 m geldt een maalstop naar het Noordzeekanaal.
+- Bij een peilstijging van de boezem wordt een maalbeperking en daarna een maalstop voor de polders ingesteld. In het model stoppen de poldergemalen bij NAP -0,41 m (20 cm boven streefpeil).
+
+**Aanvoer:**
+
+- Het belangrijkste inlaatpunt is `Gouda`, waar water uit de Hollandsche IJssel onder vrij verval of met het gemaal wordt ingelaten. Het water wordt gebruikt voor peilbeheer en om de boezem van Gouda richting Katwijk door te spoelen, tegen verzilting door zoute kwel uit de diepe polders.
+- In het model is bij Katwijk een vraag voor doorspoeling opgenomen.
+- Bij een chloridegehalte boven 250 mg/l op de Hollandsche IJssel wordt bij Gouda niet meer ingelaten. Dan kan water worden aangevoerd via de `Klimaatbestendige Wateraanvoer (KWA)`: vanuit het Amsterdam-Rijnkanaal en de Lek via de Stichtse Rijnlanden naar Bodegraven (zie [Stichtse Rijnlanden](StichtseRijnlanden.qmd)).
+
+**Uitwisseling met de buren:**
+
+- De boezem van Woerden (Stichtse Rijnlanden) watert bij `Bodegraven` af op Rijnlands boezem.
+- Vanuit Rijnlands boezem wordt water aangevoerd naar de Delflandse boezem met inlaatgemaal `Dolk` bij Leidschendam (zie [Delfland](Delfland.qmd)). In extreme situaties kan Delfland in overleg ook water lozen op Rijnlands boezem.
+
+### Haarlemmermeerpolder
+De Haarlemmermeerpolder is de grootste polder van Rijnland en is in peilvakken verdeeld, met peilen rond NAP -6 m. Binnen de polder brengen vakgemalen het water naar de hoofdvaarten. De polder wordt uitgeslagen op de Ringvaart (Rijnlands boezem) met de gemalen `De Lynden`, `De Leeghwater` en `Koning Willem I`. Het uitgeslagen water is relatief zout door kwel, en wordt daarom zoveel mogelijk in het noordelijk deel van de boezem gehouden.
+
+### Waterverdeling
+Bij dreigend watertekort zijn de afspraken vastgelegd in het waterakkoord Delfland-Rijnland en in de afspraken over de KWA met Rijkswaterstaat, de Stichtse Rijnlanden, Delfland en Schieland en de Krimpenerwaard.
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Kunstwerken zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                  | code          |   node_id | functie                |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:--------------------------------------|:--------------|----------:|:-----------------------|-----------------:|----------------:|
+| Boezemgemaal Katwijk                  | 448-036-00021 |       421 | uitlaat (doorspoeling) |             0    |           94    |
+| Boezemgemaal Gouda                    | 433-036-00021 |      1279 | uitlaat                |             0    |           40    |
+| Boezemgemaal Halfweg                  |               |      1474 | uitlaat                |             0    |           33    |
+| Boezemgemaal Spaarndam                | 464-036-00021 |       834 | uitlaat                |             0    |           32    |
+| Gemaal De Lynden                      |               |      1443 | doorlaat               |             0    |           21.25 |
+| Gemaal Koning Willem I                | 180-036-00037 |       719 | doorlaat               |             0    |           10    |
+| Gemaal De Leeghwater                  | 180-036-00036 |       718 | doorlaat               |             0    |            9.83 |
+| Inlaat Gouda (Hollandsche IJssel)     |               |       448 | inlaat                 |             8.72 |            0    |
+| Inlaat Bodegraven (2 kunstwerken)     |               |  829, 830 | inlaat                 |       2 × 4.93   |            0    |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Rijnland geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel B, hoofdstuk 5)](https://nhi.nu/documents/233/Distributiemodel_deel_B_West_Nederland_2009.pdf)
+- [Praktijk Slim Malen, Hoogheemraadschap van Rijnland (STOWA, 2023)](https://www.stowa.nl/sites/default/files/assets/AGENDA/Agenda%202023/20231031%20slim%20malen/Presentatie%204%20-%20Praktijk%20Slim%20Malen%20-%20Rene%CC%81%20van%20der%20Zwam%20-%20Hoogheemraadschap%20Rijnland.pdf)
