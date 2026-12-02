@@ -87,6 +87,7 @@ website:
         - watersystems/StichtseRijnlanden.qmd
         - watersystems/ValleienVeluwe.qmd
         - watersystems/Vechtstromen.qmd
+        - watersystems/Zuiderzeeland.qmd
 format:
   html:
     theme: cosmo

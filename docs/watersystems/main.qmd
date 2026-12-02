@@ -3,9 +3,9 @@ title: "Water systems"
 ---
 
 The nationwide model is made of the models of 22 authorities.
-The pages below are concise descriptions of the regional Ribasim models of the gravity controlled water authorities, in Dutch: how the water system works, with its main structures and capacities.
+The pages below are concise descriptions of the regional Ribasim models, in Dutch: how the water system works, with its main structures and capacities.
 [Model derivation](../workflow/index.qmd) says how it is schematized.
-The level controlled water authorities have no description yet.
+Most level controlled water authorities have no description yet.
 
 Each link opens the part of the [model viewer](../viewer.qmd) with the model of that authority.
 
@@ -34,4 +34,4 @@ Each link opens the part of the [model viewer](../viewer.qmd) with the model of 
 | Scheldestromen | Level controlled | | [42](../viewer.qmd#authority=42) |
 | Schieland en de Krimpenerwaard | Level controlled | | [39](../viewer.qmd#authority=39) |
 | Wetterskip Fryslân | Level controlled | | [2](../viewer.qmd#authority=2) |
-| Zuiderzeeland | Level controlled | | [37](../viewer.qmd#authority=37) |
+| Zuiderzeeland | Level controlled | [Beschrijving](Zuiderzeeland.qmd) | [37](../viewer.qmd#authority=37) |

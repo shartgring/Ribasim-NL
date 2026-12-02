@@ -1,0 +1,94 @@
+# Zuiderzeeland
+
+- Laatst bijgewerkt: 02-12-2026
+- [Bekijk het model in de modelviewer](/viewer.qmd#authority=37)
+
+## Systeembeschrijving
+Het beheersgebied van Zuiderzeeland bestaat uit twee hydrologisch gescheiden polders: de `Noordoostpolder` en `Oostelijk en Zuidelijk Flevoland`. Beide liggen ver onder NAP en worden volledig bemalen. Elke polder is verdeeld in afdelingen met een eigen streefpeil, die met hoofdvaarten en kunstwerken onderling verbonden zijn. Het overtollige water wordt met grote hoofdgemalen uitgeslagen op het IJsselmeer, het Markermeer, het Ketelmeer, het Kadoelermeer en de Veluwerandmeren. Water wordt ingelaten vanuit dezelfde rijkswateren, vooral voor beregening, infiltratie en doorspoeling in de Noordoostpolder.
+
+Zuiderzeeland is ook in droge perioden een netto waterleverancier aan de rijkswateren: door de kwel (circa 1 mm/dag) is er alleen op de droogste dagen een netto watervraag.
+
+In het model wordt dit beschreven met de [peilbeheerste workflow](/workflow/level-controlled.qmd): de peilgebieden zijn Basins en de gemalen en inlaten zijn Pumps en Outlets die op het streefpeil sturen.
+
+### Noordoostpolder
+De Noordoostpolder (circa 48.000 ha) bestaat uit drie afdelingen en het onderbemalen gebied rond Tollebeek:
+
+| afdeling        | oppervlak | streefpeil  |
+|:----------------|----------:|:------------|
+| Lage Afdeling   | 32.160 ha | NAP -5,70 m |
+| Tussen Afdeling |  4.800 ha | NAP -5,00 m |
+| Hoge Afdeling   |  7.200 ha | NAP -4,50 m |
+| Tollebeek       |  3.840 ha | gemiddeld NAP -6,30 m |
+
+**Afvoer:**
+
+- De drie hoofdvaarten, de `Lemstervaart`, de `Urkervaart` en de `Zwolschevaart`, komen samen bij Emmeloord en voeren het water af naar de hoofdgemalen.
+- `Gemaal Buma` (Lemmer) en `gemaal Vissering` (Urk) slaan het water van de Lage Afdeling uit op het `IJsselmeer`.
+- `Gemaal Smeenge` (Kraggenburg) slaat het water van de Hoge Afdeling via het Vollenhover Kanaal uit op het `Kadoelermeer`. Omdat het polderwater zout is (meer dan 300 mg/l chloride) wordt Smeenge alleen bij extreem waterbezwaar ingezet. Normaal stroomt de Hoge Afdeling af via de Lage Afdeling.
+- De `Marknessersluis` regelt het peil van de Hoge Afdeling en loost op de Lage Afdeling.
+- De Tussen Afdeling loost via de AMT-stuw op de Lage Afdeling. `Gemaal De Expansie` verbindt de Tussen Afdeling met de Hoge Afdeling.
+- De onderbemalingen rond Tollebeek slaan uit op de Lage Afdeling.
+
+**Aanvoer:**
+
+- Langs de noord-, oost- en zuidoostrand van de polder liggen zandgronden die afhankelijk zijn van wateraanvoer voor beregening en infiltratie. Het ingelaten water wordt ook gebruikt om sloten en vaarten door te spoelen.
+- Water wordt ingelaten vanuit het `IJsselmeer` (onder andere bij Lemmer, Urk en Ramspol), vanuit het `Kadoelermeer` en `Zwarte Meer` (onder andere Blokzijl, Repelweg) en vanuit de Friese boezem en Drents Overijsselse Delta (Kuinre). Daarnaast zijn er enkele kleine hevels.
+- Bij nachtvorst wordt in de fruitteeltgebieden water ingelaten en worden stuwen opgezet.
+
+### Oostelijk en Zuidelijk Flevoland
+Oostelijk en Zuidelijk Flevoland (circa 98.000 ha) bestaat uit twee afdelingen:
+
+| afdeling      | streefpeil  |
+|:--------------|:------------|
+| Hoge Afdeling | NAP -5,20 m |
+| Lage Afdeling | NAP -6,20 m |
+
+**Afvoer:**
+
+- Het peil wordt gehandhaafd met vier hoofdgemalen, gestuurd op een gewogen peil van de hoofdvaarten van beide afdelingen, de `Hoge Vaart` en de `Lage Vaart`.
+- `Gemaal De Blocq van Kuffeler` (Almere) slaat uit op het `Markermeer`, vanuit beide afdelingen.
+- `Gemaal Wortman` (Lelystad) slaat de Lage Afdeling uit op het `Markermeer`.
+- `Gemaal Colijn` (Ketelhaven) slaat uit op het `Ketelmeer`, vanuit beide afdelingen.
+- `Gemaal Lovink` (Biddinghuizen) slaat de Hoge Afdeling uit op het `Veluwemeer`.
+- Via het aflaatwerk in de `Larservaart` kan water van de Hoge naar de Lage Afdeling worden afgevoerd, bij te hoge peilen in de Hoge Afdeling of om de Lage Vaart door te spoelen.
+
+**Aanvoer:**
+
+- De kwel is voldoende om de peilen in droge perioden te handhaven. Wateraanvoer is normaal niet nodig.
+- Om de waterkwaliteit van de Veluwerandmeren te verbeteren wordt 's zomers water uit het `Markermeer` ingelaten bij de Zuidersluis (bij gemaal De Blocq van Kuffeler) en via de Hoge Afdeling door `gemaal Lovink` uitgeslagen op het `Veluwemeer` (circa 7,8 m³/s).
+- In het model kunnen de afdelingen daarnaast water inlaten bij de sluizen en gemalen langs het Markermeer, het Gooimeer, het Wolderwijd, het Veluwemeer, het IJsselmeer en het Ketelmeer.
+
+### Waterverdeling
+De waterverdeling in tijden van tekort is vastgelegd in de bestuursovereenkomst Waterverdeling regio IJsselmeergebied en in de waterakkoorden met Rijkswaterstaat. De watervraag van Zuiderzeeland in de verdringingsreeks is maximaal 16,3 m³/s, waarvan het grootste deel voor beregening van akkerbouw (11,3 m³/s) en peilhandhaving (2,8 m³/s).
+
+## Capaciteiten
+Per kunstwerk, gespecificeerd op `naam`, `code` (waterbeheerder), `node_id` (v.h. Ribasim model) zijn hieronder de functie (`inlaat`, `doorlaat`, `uitlaat`, `uitlaat (doorspoeling))`) en de capaciteiten onder `aanvoer` en `afvoer` condities opgegeven. Inlaten zonder naam in de brongegevens zijn genoemd naar hun locatie.
+
+| naam                                      | code   |   node_id | functie  |   aanvoer [m3/s] |   afvoer [m3/s] |
+|:------------------------------------------|:-------|----------:|:---------|-----------------:|----------------:|
+| Gemaal Buma                               | P2000  |       815 | uitlaat  |              0   |            36   |
+| Gemaal Colijn (Hoge Afdeling)             | P2300  |       788 | uitlaat  |              0   |             9.7 |
+| Gemaal Colijn (Lage Afdeling)             | P2300  |       787 | uitlaat  |              0   |            16.7 |
+| Gemaal De Blocq van Kuffeler (Hoge Afd.)  | P2600  |       855 | uitlaat  |              0   |            31.2 |
+| Gemaal De Blocq van Kuffeler (Lage Afd.)  | P2600  |       853 | uitlaat  |              0   |            25.7 |
+| Gemaal De Expansie                        | OP3140 |       364 | doorlaat |              0   |             4.4 |
+| Gemaal Lovink                             | P2400  |       766 | uitlaat  |              0   |            19.3 |
+| Gemaal Smeenge                            | P2100  |       527 | uitlaat  |              0   |            20.7 |
+| Gemaal Vissering                          | P2200  |       814 | uitlaat  |              0   |            40   |
+| Gemaal Wortman                            |        |       857 | uitlaat  |              0   |            33.3 |
+| Marknessersluis                           |        |       486 | doorlaat |             17.6 |            17.6 |
+| Inlaat IJsselmeer bij Urk                 |        |       869 | inlaat   |             14   |             0   |
+| Inlaat IJsselmeer bij gemaal Vissering    |        |       892 | inlaat   |              4.3 |             0   |
+| Inlaat Kadoelermeer bij Kraggenburg       | IW4545 |       438 | inlaat   |             19.6 |             0   |
+| Inlaat IJsselmeer, Lage Afdeling Flevoland|        |       863 | inlaat   |             12.8 |             0   |
+| Inlaat Ketelmeer bij gemaal Colijn        |        |       871 | inlaat   |              6.4 |             0   |
+| Inlaat Markermeer bij De Blocq van Kuffeler |      |       309 | inlaat   |             17.5 |             0   |
+| Inlaat Gooimeer                           |        |       687 | inlaat   |             17.5 |             0   |
+| Inlaat Wolderwijd                         |        |       384 | inlaat   |             14.8 |             0   |
+| Inlaat Veluwemeer bij gemaal Lovink       |        |       475 | inlaat   |             14.8 |             0   |
+
+## Bronnen
+Bovenstaand model is afgeleid van de door Zuiderzeeland geleverde gegevens, op de manier waarop HKV dat in 2024 deed. Dit is bewerkt, geparameteriseerd en voorzien van sturing met deze [workflow](/workflow/level-controlled.qmd). Voor de beschrijving is tevens gebruik gemaakt van:
+
+- [Documentatie Distributiemodel (Deel C, hoofdstuk 19)](https://nhi.nu/documents/234/Distributiemodel_deel_C_noord_Oost_en_Zuid_Nederland_2009.pdf)
+- [Bestuursovereenkomst Waterverdeling regio IJsselmeergebied (2022)](https://www.hunzeenaas.nl/app/uploads/2022/02/Bestuursovereenkomst-regio-IJsselmeergebied-1.pdf) en het [achtergronddocument (2021)](https://noordholland.bestuurlijkeinformatie.nl/Document/View/256f9bd3-afeb-400c-ae2e-2a2c71348cb9)
