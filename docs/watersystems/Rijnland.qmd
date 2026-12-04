@@ -20,7 +20,7 @@ De boezem is een stelsel van meren, vaarten en kanalen met een oppervlak van cir
   - gemaal `Gouda` naar de `Hollandsche IJssel` (40 m³/s).
 - In het model slaan de boezemgemalen in stappen aan wanneer het boezempeil boven circa NAP -0,60 m stijgt; Katwijk heeft zes stappen tussen NAP -0,595 m en NAP -0,56 m.
 - Bij hoge waterstanden op het Noordzeekanaal wordt gevraagd de bemaling bij Spaarndam en Halfweg te stoppen (vanaf NAP -0,30 m), en bij NAP 0,00 m geldt een maalstop naar het Noordzeekanaal.
-- Bij een peilstijging van de boezem wordt een maalbeperking en daarna een maalstop voor de polders ingesteld. In het model stoppen de poldergemalen bij NAP -0,41 m (20 cm boven streefpeil).
+- Bij een peilstijging van de boezem wordt een maalbeperking en daarna een maalstop voor de polders ingesteld. In het model stoppen de poldergemalen bij NAP -0,41 m in de zomer en NAP -0,44 m in de winter (20 cm boven streefpeil).
 
 **Aanvoer:**
 
